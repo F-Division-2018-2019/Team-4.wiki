@@ -20,8 +20,3 @@ Parallel-kinematics-based robots hold significant promise because the actuators 
 Conveyors are used when material is to be moved frequently between specific points over a fixed path and when there is a sufficient flow volume to justify the fixed conveyor investment.Different types of conveyors can be characterized by the type of product being handled: unit load or bulk load; the conveyor’s location: in-floor, on-floor, or overhead, and whether or not loads can accumulate on the conveyor. Accumulation allows intermittent movement of each unit of material transported along the conveyor,while all units move simultaneously on conveyors without accumulation capability.
 
 ![Conveyors](http://s0.geograph.org.uk/geophotos/01/73/13/1731383_4516f6fc.jpg)
-
-
-# Components And Sub-Components:
-
-## 
