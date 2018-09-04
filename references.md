@@ -13,3 +13,6 @@ website reference
 2. http://www.lowtechmagazine.com/2011/01/aerial-ropeways-automatic-cargo-transport.html
 
 3. http://4.imimg.com/data4/OK/KL/MY-2464322/motor-type-construction-mini-lift-500x500.jpg
+
+4. cargo shifting
+   http://globse.com>cargo shifting
