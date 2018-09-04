@@ -72,10 +72,10 @@ Ranking the objectives in the order of decreasing value of importance and the li
 1. The device must be automatic.
 2. The machine should lift cargo from different floors.
 3. the machine should understand the coding language. 
+4. the machine should consume less energy.
 
 ## Revised Problem Definition:
-  design a device for the lifting of cargo which is placed at different floors using sensors.the length of the machine should be 5 feet,device must be affordable,user friendly,easily handled.the device should lift the minimum weight of 200gm
-and cost's less than Rs.4000.
+  design a device for the lifting of cargo which is placed at different floors using sensors.the length of the machine should be 5 feet,device must be affordable,less energy consuming,user friendly,easily handled.the device should lift the minimum weight of 200gmand cost's less than Rs.4000.
 
 
 
