@@ -28,3 +28,10 @@ unlike most earlier programmable circuit boards, the arduino does not require th
  * Robot grippers with 2 fingers
   These are the simplest robot gripper , suitable for many industrial products and easy to manufacture. Within this group ,different alternatives can be found with opening control,pressure control,distance control in opening and closing,picking up pieces by inserting the two fingers inside a hole.They can also have pneumatic or electric actuation.
  * Robot gripper with  
+
+
+
+ TWO CHANNEL RELAY BOARD (12V)
+
+
+https://www.exploreembedded.com/wiki/images/thumb/d/d8/DSC00727.JPG/1020px-DSC00727.JPG
