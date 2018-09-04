@@ -53,9 +53,10 @@ Design a automatic machine that shifts the cargo from one building to another at
 
 ## Identify constraints
 
-1. The length of the device should not exceed 5 feet.
-2. The cost of the device should be less than Rs.4000
-3. The machine should lift a maximum weight of 200 gm.
+1.  Length of the device should not exceed 5 feet.
+2. Cost of the device should be less than Rs.4000
+3. Machine should lift a maximum weight of 10 gm.
+4. Maximum weight of machine is nearly 100 gm.
 
 ## Version 1.2
 Design a automatic machine that shifts the cargo from one building to other.The machine should be able to lift cargo from different floors. The cost of the device should be less than Rs.4000 and size should not exceed 5 feet.
