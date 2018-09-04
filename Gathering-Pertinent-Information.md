@@ -127,7 +127,7 @@ If the rope and pulley system does not dissipate or store energy, then it's mech
 3. Compound
 
 #  IR SENSORS
-
+![chinmay](https://upload.wikimedia.org/wikipedia/commons/d/da/Infrared_Transceiver_Circuit.jpg)
  IR sensors or infrared sensors are light based sensor that are used in various applications like proximity and object detection. IR Sensors are used as proximity sensors in almost all mobile phones.
 
  There are two types of infrared or IR Sensors: Transmissive type and reflective type. In  Transmissive type IR Sensor, the IR Transmitter(usually an IR LED) and the IR Detector(usually a photo diode) are positioned facing each other so that when an object passes between them, the sensor detects the object.
