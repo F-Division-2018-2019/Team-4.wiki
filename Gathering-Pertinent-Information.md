@@ -94,7 +94,7 @@ An electric motor is an electrical machine that converts electrical energy into 
  * The on board relay can handle current up to 10A.
 
 # RACK AND PINION
- 
+ ![chinmay](https://upload.wikimedia.org/wikipedia/commons/e/ee/Rack_and_Pinion_valve.jpg)
   A rack and pinion is type of linear actuator that comprises a pair of gears which convert rotational motion into linear motion. A circular gear called "the pinion" engages teeth on a linear "gear" bar called "the rack", rotational motion applied with the pinion causes the rack to move relative to the pinion, there by translating the rotational motion of the pinion into linear motion.
 
 For example, in a rack railway, the rotation of a pinion mounted on a locomotive or a railcar engages a rack between the rails and forces a train up a steep slope.
@@ -145,7 +145,7 @@ If the rope and pulley system does not dissipate or store energy, then it's mech
  For example: Arduino based Range Finder is a simple project using Ultrasonic Senor i.e. Portable ultrasonic range meter.
 
 # BREADBOARD
-
+![chinmay](https://upload.wikimedia.org/wikipedia/commons/5/5a/Final_render_pic_on_breadboard.png)
  A Breadboard is a construction base for prototyping of electronics. Originally it was literally a breadboard , a polished piece of wood user for slicing bread. Because the solderless beardboard does not require soldering, it is reusable. This makes it easy to use for creating temporary prototypes and experimenting with circuit design. For this reason, solderless breadboard are also popular with students and in technological education. Older breadboard types did not have this property. A stripboard and similar prototyping printed circuits boards, which are used to build semi-permanent soldered prototypes or one-offs, cannot easily be reused. A variety of electronic systems may be prototyped by using breadboards, from analog and digital circuits to complete central processing units(CPUs).
 
 
