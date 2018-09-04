@@ -12,14 +12,15 @@ The greatest demand in day to day life has increased for robotic machines ,due t
 A crane is a type of machine, generally equipped with a hoist rope, wire ropes or chains, and sheaves, that can be used both to lift and lower materials and to move them horizontally. It is mainly used for lifting heavy bulkier things and transporting them to other places. The device uses one or more simple machines to create mechanical advantage and thus move loads beyond the normal capability of a human. Cranes are commonly employed in the transport industry for the loading and unloading of freight, in the construction industry for the movement of materials, and in the manufacturing industry for the assembling of heavy equipment.
 ![Crane PNG](http://pngimg.com/uploads/crane/crane_PNG8.png)
 
-## High-speed pick-and-place robots based on parallel kinematics: 
-Parallel-kinematics-based robots hold significant promise because the actuators can be placed near the base of the robot, significantly reducing the inertia of the moving links and enabling high speed operation. These robots are bringing speeds comparable to the hardware-based fixed automation to the new era of flexible, programmable automation. 
-![Pick and place machines](https://upload.wikimedia.org/wikipedia/commons/0/09/Manufacturing_equipment_117.jpg)
-
 ## Conveyors: 
 Conveyors are used when material is to be moved frequently between specific points over a fixed path and when there is a sufficient flow volume to justify the fixed conveyor investment.Different types of conveyors can be characterized by the type of product being handled: unit load or bulk load; the conveyor’s location: in-floor, on-floor, or overhead, and whether or not loads can accumulate on the conveyor. Accumulation allows intermittent movement of each unit of material transported along the conveyor,while all units move simultaneously on conveyors without accumulation capability.
 
 ![Conveyors](http://s0.geograph.org.uk/geophotos/01/73/13/1731383_4516f6fc.jpg)
+
+## Cable transport:
+Cable transport is a broad class of transport modes that have cables. They transport passengers and goods, often in vehicles called cable cars. The cable may be driven or passive, and items may be moved by pulling, sliding, sailing, or by drives within the object being moved on cableways. The use of pulleys and balancing of loads moving up and down are common elements of cable transport. They are often used in mountainous areas where cable haulage can overcome large differences in elevation.
+
+![cable cars](https://cdn.pixabay.com/photo/2017/04/14/09/40/london-2229655_960_720.jpg)
 
 # References:
 
