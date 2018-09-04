@@ -42,3 +42,8 @@ Website reference
 
 4. Cargo shifting
    http://globse.com>cargo shifting
+
+5. https://www.pfri.uniri.hr/~bopri/documents/16-ME-tal_001.pdf
+
+6. https://spectrum.ieee.org/automaton/robotics/industrial-robots/four-technology-trends-from-the-international-robot- 
+exhibition-2013
