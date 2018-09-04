@@ -110,6 +110,7 @@ A generating rack is rack outline used to indicate tooth details and dimensions 
    The rack carries the full load of the actuator directly and so the driving pinion is usually small, so that the gear ratio reduces the torque required. This force, thus torque, may still be substantial and so it is common for their to be a reduction gear immediately before this by either a gear or worm gear reduction. Rack gears have a higher ratio, thus require a greater driving torque, than screw actuators.
 
 # ROPE AND PULLEY DRIVE
+![chinmay](https://upload.wikimedia.org/wikipedia/commons/e/e9/Four_pulleys.svg)
   A rope and pulley system-that is, a block and tackle is characterized by the use of a single continuous rope to transmit a tension force around one or more pulleys to lift or move a load-the rope may be a light line or a strong cable. This system is included in the list of simple machines identified by renaissance scientists.
 
 If the rope and pulley system does not dissipate or store energy, then it's mechanical advantage is the number of parts of the rope that act on the load. This can be shown as follows.
