@@ -20,3 +20,24 @@ Parallel-kinematics-based robots hold significant promise because the actuators 
 Conveyors are used when material is to be moved frequently between specific points over a fixed path and when there is a sufficient flow volume to justify the fixed conveyor investment.Different types of conveyors can be characterized by the type of product being handled: unit load or bulk load; the conveyor’s location: in-floor, on-floor, or overhead, and whether or not loads can accumulate on the conveyor. Accumulation allows intermittent movement of each unit of material transported along the conveyor,while all units move simultaneously on conveyors without accumulation capability.
 
 ![Conveyors](http://s0.geograph.org.uk/geophotos/01/73/13/1731383_4516f6fc.jpg)
+
+# References:
+
+Book references
+1.  Chisholm, Hugh, ed. (1911). "Cargo". Encyclopædia Britannica (11th ed.). Cambridge University Press. 
+ 
+2.  International Guidelines on Safe Load Securing for Road Transport Archived 2015-07-06 at the Wayback Machine.
+
+3. Cargo Work by D.J. House - Goodreads
+   www.goodreads.com/book/show/16790713-cargo-work
+ 
+Website reference
+1. Cargo - Wikipedia
+   https://en.wikipedia.org/wiki/Cargo
+
+2. http://www.lowtechmagazine.com/2011/01/aerial-ropeways-automatic-cargo-transport.html
+
+3. http://4.imimg.com/data4/OK/KL/MY-2464322/motor-type-construction-mini-lift-500x500.jpg
+
+4. Cargo shifting
+   http://globse.com>cargo shifting
