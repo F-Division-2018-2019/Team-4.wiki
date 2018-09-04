@@ -1,7 +1,7 @@
 # CASE STUDY
 Need statement: Cargo robot
 
-Designers: Priya , Kaveri , Deepa , Manojkumar,Chinmay.
+Designers: Priya , Kaveri , Deepa , Manojkumar , Chinmay.
 
 Users: Civilians
 
