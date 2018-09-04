@@ -3,6 +3,8 @@ Need statement: Cargo robot
 
 Designers: Priya , Kaveri , Deepa , Manojkumar , Chinmay.
 
+Clients: Mr.sanjeev
+
 Users: Civilians
 
 | QUESTION SUCH AS | THIS QUESTION HELPS THE DESIGNER TO IDENTIFY |
