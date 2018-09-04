@@ -27,11 +27,22 @@ unlike most earlier programmable circuit boards, the arduino does not require th
  # Types of robot gripper
  * Robot grippers with 2 fingers
   These are the simplest robot gripper , suitable for many industrial products and easy to manufacture. Within this group ,different alternatives can be found with opening control,pressure control,distance control in opening and closing,picking up pieces by inserting the two fingers inside a hole.They can also have pneumatic or electric actuation.
- * Robot gripper with  
+ * Robot gripper with 2 fingers 
+ These are simplest robot gripper ,suitable for many industrial products and easy to manufacture.Within this group ,different alternatives can be found with opening control ,pressure control,distance control in opening and closing ,picking p pieces by inserting the two fingers inside a hole .They can also have pneumatic or electric actuation.
+ * Robot grippers with 3 fingers 
+  This type of robot gripper is not used that often since most automation causes can be solved with a two finger gripper.
+  However ,when it is necessary to pick up delicate objects with strength and precision, three fingers grippers are the solution.Besides they adopt even better to non-flat surfaces with articulated fingers.Some examples are Robotiq for UR,Kinova and Robo Cylinder from IAI.
+ 
+* Robot grippers with flexible fingers 
+
+* Big robot grippers for palletizing 
+
+* Semi-professional 3D printed Robot grippers
+    
 
 
 
- TWO CHANNEL RELAY BOARD (12V)
+ T
 
 
 
