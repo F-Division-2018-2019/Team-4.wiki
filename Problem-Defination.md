@@ -42,7 +42,7 @@ Priority among various objectives is set through a technique called Pair-wise Co
 
 | Goals | Shifting | Speed | Affordable | User friendly | Score |
 | ----- | -------- | ---------- | ---------- | ------------- | ----- |
-| Shipping | ***** | 1 | 1 | 1 | 3 |
+| Shifting | ***** | 1 | 1 | 1 | 3 |
 | Speed | 0 | ***** | 0 | 0 | 1 | 1 |
 | Affordable | 0 | 1 | ***** | 0 | 1 | 
 | User friendly | 0 | 0 | 1 | ***** | 1 |
