@@ -62,3 +62,17 @@ Website reference
 
 6. https://spectrum.ieee.org/automaton/robotics/industrial-robots/four-technology-trends-from-the-international-robot- 
 exhibition-2013
+7. hydraulic crane
+   htttps://youtube.be/twMBeEG-koE
+8. Https://youtube.be/dJZukRkYuk
+   published on 20 dec 2017
+    walling siren  using 555 timer {hobby project}
+9. https://youtube.be/XOH20kh4Khc
+ published on 31 march 2011
+  david braitwaite
+10. https://youtube.be/6xiGNykNUTQ
+   Published on 23 jan 2016
+    bookprox
+11. https://youtube.be/zUUYdFXDLqs
+    published on 31 march 2017
+   yuri ostr
