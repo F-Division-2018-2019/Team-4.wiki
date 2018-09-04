@@ -34,4 +34,4 @@ unlike most earlier programmable circuit boards, the arduino does not require th
  TWO CHANNEL RELAY BOARD (12V)
 
 
-https://www.exploreembedded.com/wiki/images/thumb/d/d8/DSC00727.JPG/1020px-DSC00727.JPG
+
