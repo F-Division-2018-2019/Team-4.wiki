@@ -137,7 +137,7 @@ If the rope and pulley system does not dissipate or store energy, then it's mech
  Different applications where IR Sensor is implemented are Mobile phones, Robots, Industrial assembly, Automobiles etc.
 
  #  UITRASONIC SENSORS
-
+![chinmay](https://upload.wikimedia.org/wikipedia/commons/d/d9/Stepper_Motor_11.jpg)
  An Ultrasonic sensor is a non-contact type device that can be used to measure distance as well as velocity of an object. An Ultrasonic sensor works based on the properties of the sound waves with frequency greater than that of the human audible range.
 
  Using the time of flight of the sound wave, an Ultrasonic sensor can measure the distance of the objects (similar to SONAR). The Doppler Shift property of the sound wave is used to measure the velocity of an object.
