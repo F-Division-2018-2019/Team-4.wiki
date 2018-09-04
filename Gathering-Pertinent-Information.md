@@ -94,6 +94,7 @@ An electric motor is an electrical machine that converts electrical energy into 
  * The on board relay can handle current up to 10A.
 
 # RACK AND PINION
+ 
   A rack and pinion is type of linear actuator that comprises a pair of gears which convert rotational motion into linear motion. A circular gear called "the pinion" engages teeth on a linear "gear" bar called "the rack", rotational motion applied with the pinion causes the rack to move relative to the pinion, there by translating the rotational motion of the pinion into linear motion.
 
 For example, in a rack railway, the rotation of a pinion mounted on a locomotive or a railcar engages a rack between the rails and forces a train up a steep slope.
