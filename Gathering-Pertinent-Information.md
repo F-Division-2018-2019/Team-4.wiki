@@ -76,3 +76,5 @@ exhibition-2013
 11. https://youtube.be/zUUYdFXDLqs
     published on 31 march 2017
    yuri ostr
+
+12. Cable Car:How they work http://www.cablecarmuseum.org/the-grip.html
