@@ -34,37 +34,48 @@ THE FOLLOWING ARE THE INFORMATION OBTAINED FROM THE WEBSITE SEARCH,LITERACY SOUR
 ## A list of design objectives:
 1. Machine must shift cargo efficiently.
 2. The machine should be affordable.
+3. the machine should be portable.
+4. the machine should be automatic, efficient and should have good working speed.
 
 ## Prioritize the identified design objectives
 
 Priority among various objectives is set through a technique called Pair-wise Comparison Chart(PCC)
 
-| Goals | | Speed | Affordable | | Score |
+| Goals |safety | Speed | Affordable | portable | Score |
 | ----- | -------- | ---------- | ---------- | ------------- | ----- |
-|  | ***** | 1 | 1 | 1 | 3 |
-| Speed | 0 | ***** | 0 | 0 | 1 | 1 |
-| Affordable | 0 | 1 | ***** | 0 | 1 | 
-| | 0 | 0 | 1 | ***** | 1 |
+| safety    | ***** | 1 | 1 | 1 | 3 |
+| Speed     | 0 | ***** | 0 | 0 | 0 | 
+| Affordable| 0 | 1 | ***** | 0 | 1 | 
+| portable  | 0 | 1 | 1 | ***** | 2 |
 
+
+Ranking the objectives in the order of decreasing value of importance and the list is 
+1.safety
+2.portable
+3.affordable
+4.speed
 
 ## Version 1.1
-
+   design a device that ships cargo from one building to another.the device should be portable,posses all features,cost efficient and it should work as fast as possible.
 
 ## Identify constraints
 
 1. Length of the device should not exceed 5 feet.
-2. Machine should lift a maximum weight of 100 gm.
-
+2. Machine should lift a minimum weight of 100 gm.
+3. device should be fixed to one place.
+4. the cost of the device should not exceed Rs.4000
 
 ## Version 1.2
-
+ design a device for the shifting of carton cargo from one building to other.the machine should be user friendly,safe to use,have more working efficiency with the sensibility of cargo.the length of the machine is 5 feet and it could cost less than Rs.4000 
 
 ## Identify functions
 1. The device must be automatic.
 2. The machine should lift cargo from different floors.
+3. the machine should understand the coding language. 
 
 ## Revised Problem Definition:
-
+  design a device for the lifting of cargo which is placed at different floors using sensors.the length of the machine should be 5 feet,device must be affordable,user friendly,easily handled.the device should lift the minimum weight of 200gm
+and cost's less than Rs.4000.
 
 
 
