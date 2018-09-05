@@ -11,9 +11,57 @@ The greatest demand in day to day life has increased for robotic machines ,due t
 
 https://create.arduino.cc/projecthub/AlexisTM/flyingros-19d26b?ref=tag&ref_id=drones&offset=19
 
+1.ABOUT THIS PROJECT
+Flyingros is built as a part of a collaborative project between UCL/Civil and Environmental Engineering department and MIT (Boston) which intends to demonstrate the feasibility of automated construction of buildings using multi-rotors.
+For this project, we have to make a complete application from the localisation to a control interface. Feel free to take our project as example for yours.
+Developed in this project :
+* 	Indoor & outdoor localisation
+*	Fixed laser localisation system
+*	RTK, vision, lasers fused position though ethzasl-msf
+*	Vision odometry example via SVO/ROVIO/PTAM/ORB-SLAM/...
+*	Navigation
+*	Task messages and handling
+*	Web control interface
+To achieve the autonomous flight, the most crucial part is the localisation system. Therefore we chose to make this project public and share how to build the positioning system based on the RTK, Vision odometry,
+
 *  Simple Robotic Hand:
 
 https://www.robotshop.com/letsmakerobots/simple-robotic-hand
+
+long winter evenings I decided to build something to play with. I started from a scratch and this is the result. It is the regular copy/paste appearance robotic hand. It is possible to buy several models from Lynxmotion. But you would miss the discoverers' adrenaline way.
+ 
+Basic movements:
+•	Servo0 - Base rotation 180° degrees
+•	During Servo1 - Arm up/down 90° degrees - but using angular mechanism to utilise 180° servo movement
+•	Servo2 - Hand up/down 160°degrees - limited by design
+•	Servo3 - Palm up/down 180°
+•	Servo4 - Palm rotation 180° degrees
+•	Servo5 - Fingers 2cm to 7cm width
+Power source:
+Shimastu Lead- Acid accumulator 12V 1,3 Ah
+This is really necessary, because the peak current drain easilly exceeds 3 amperes
+ 
+ 
+Two independent voltage regulators are used.
+1.	Picaxe standard board is equipped with one.
+2.	For servos I used regulated Heavy duty regulator tuned to 6V. It is designed for 3A constant drain. Peak limit is by it´s heat - 105° C.
+ 
+Actuators:
+4x Hitec 422 servos
+1x noname servo - palm rotation
+1x Graupner 141 servo - smallest - high torque
+ 
+Construction:
+Aluminium profiles - from Baumax stores - easy to be cut on kitchen table (don´t tell my wife).
+Simple tools are available -like this one 10$ drill.
+ 
+ 
+ 
+Construction details:
+ 
+Angular mechanism.
+When the hand is in horizontal position, the force required to move it up is at maximum. In this situation the angular mechanism provides the highest totque from the servo. At the starting point it is mathematically unlimited. In reality it moves 500g load plus main hand weight on 0,5 a long arm
+
 
 *  Ultrasonic Object Detection Project:
 
