@@ -337,10 +337,10 @@ fig[18]
  * fig [13]https://www.electrokit.com/uploads/productimage/41010/41010629.jpg
  * fig [14]https://www.electrokit.com/uploads/productimage/41010/41010629.jpg
  * fig [15]https://5.imimg.com/data5/TG/LQ/MY-23422471/rack-pinions-500x500.jpg
- * fig [16]dia/commons/e/e9/Four_p![chinmay](https://upload.wikimedia.org/wikipeulleys.svg)
- * fig [17]![chinmay](https://upload.wikimedia.org/wikipedia/commons/d/da/Infrared_Transceiver_Circuit.jpg)
- * fig [18](https://upload.wikimedia.org/wikipedia/commons/1/17/HC_SR04_Ultrasonic_sensor_1480319_20_21_HDR_Enhancer.jpg)
- * fig [19](https://upload.wikimedia.org/wikipedia/commons/5/5a/Final_render_pic_on_breadboard.png)
+ * fig [16]https://upload.wikimedia.org/wikipeulleys.svg
+ * fig [17]https://upload.wikimedia.org/wikipedia/commons/d/da/Infrared_Transceiver_Circuit.jpg
+ * fig [18]https://upload.wikimedia.org/wikipedia/commons/1/17/HC_SR04_Ultrasonic_sensor_1480319_20_21_HDR_Enhancer.jpg
+ * fig [19]https://upload.wikimedia.org/wikipedia/commons/5/5a/Final_render_pic_on_breadboard.png
 
 https://www.nasa.gov/audience/for students/5-8/features/.../what-is-a-helicopter/58.html 
 
