@@ -1,0 +1,1 @@
+![fig 1](https://upload.wikimedia.org/wikipedia/commons/a/a1/Encoder_incremental_Dynapar_B58N.jpg)
