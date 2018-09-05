@@ -111,12 +111,13 @@ unlike most earlier programmable circuit boards, the arduino does not require th
 An electric motor is an electrical machine that converts electrical energy into mechanical energy.Most electric motors operate through the interaction between the motors magnetic field and winding currents to generate force in the form of rotation.Electric motors can be powered by D.C current sources,such as from batteries,motor vehicles or rectifiers or by A.C sources such as from batteries ,motor vehicles or rectifiers by A.C sources such as power grid, inverters or electrical motors.An electric generator is mechanically identical to an electric motors , but operates in reverse direction ,accepting mechanical energy into electrical energy.
  Electrical motors produce linear or rotatory force and can be distinguished from devices such as magnetic solenoid and loud speakers that convert electricity into motion but do not generate usable mechanical force,which are respectively referred to as actuators and transducers.
 
-![chinmay ](https://upload.wikimedia.org/wikipedia/commons/f/f4/DC_Motor.jpg)
+fig[10]![chinmay ](https://upload.wikimedia.org/wikipedia/commons/f/f4/DC_Motor.jpg)
 # Servo motor
  A servo motors is a rotary actuator or linear actuator that allows for precise control of angular or linear position ,velocity and angular or linear position ,velocity and acceleration.It consist of suitable motor coupled to a sensor for position feedback.Servo motor are not a specific class of motor although the term servo motor is often used to refer to a motor suitable for use in a a closed loop control system. Servo motors are used in application such as robotics ,CNC machinery or automated manufacturing.
 
 # Servo motor(SG90):
-
+ fig [11]
+ (https://c1.staticflickr.com/1/623/32274695186_01078d8914_b.jpg)
  wire configuration of the servo motor(SG90)
 1. Brown: Ground wire connected to the ground of system.
 2. Red: Powers the motor typically +5V is used.
@@ -148,7 +149,8 @@ An electric motor is an electrical machine that converts electrical energy into 
  A Unipolar stepper motor has one winding with center tap per phase. Each section winding is switched on for each direction of magnetic field. Since in this a magnetic pole can be reversed without switching the direction of current, the commutation circuit can be made very simple for each winding. Typically, given a phase, this center tap of each winding is made common: giving three leads per phase and six leads for a typical two phase motor. Often, these two phase commons are internally joined, so the motor has only five leads.
 
 # 28BYJ48- STEPPER MOTOR
-![](https://www.electrokit.com/uploads/productimage/41010/41010629.jpg)
+ fig 12
+  ![](https://www.electrokit.com/uploads/productimage/41010/41010629.jpg)
 
  The 28BYJ48 is a small stepper motor suitable for a large range of applications.
 
@@ -196,6 +198,7 @@ An electric motor is an electrical machine that converts electrical energy into 
 Bipolar motors have a single winding per phase. The current in a windings needs to be reversed in order to reverse a magnetic poles, so the driving circuit must be more complicated, typically with H-Bridge arrangement(however there are several off the shelf driver chips available to make this a simple affairs). There are two leads per phase, none are common.
 
 # NEMA17: 
+Fig [13]
 ![](https://ae01.alicdn.com/kf/HTB1YWRJIXXXXXa_XpXXq6xXFXXXx/9deg-Nema-17-Bipolar-Stepper-Motor-0-9A-36Ncm-51oz-in-17HM15-0904S.jpg_640x640.jpg)
  It is 4.2 kgcm stepper motor for a high torque applications.
 
@@ -229,6 +232,7 @@ Bipolar motors have a single winding per phase. The current in a windings needs 
 
 
 # TWO CHANNEL RELAY BOARD
+fig [14]
 ![](https://potentiallabs.com/cart/image/cache/2-ch-relay-module-1-800x800.jpg)
  Relay breakout board helps to switch AC devices. It has two channels that it can switch. It is compatible with Arduino, AVR,PIC and other microcontrollers. For example the relay operates on 12V DC, hence you need to connect a 12V input to drive it.
 
@@ -237,6 +241,7 @@ Bipolar motors have a single winding per phase. The current in a windings needs 
  * The on board relay can handle current up to 10A.
 
 # RACK AND PINION
+ fig [15]
 ![](https://5.imimg.com/data5/TG/LQ/MY-23422471/rack-pinions-500x500.jpg)
   A rack and pinion is type of linear actuator that comprises a pair of gears which convert rotational motion into linear motion. A circular gear called "the pinion" engages teeth on a linear "gear" bar called "the rack", rotational motion applied with the pinion causes the rack to move relative to the pinion, there by translating the rotational motion of the pinion into linear motion.
 
@@ -253,7 +258,8 @@ A generating rack is rack outline used to indicate tooth details and dimensions 
    The rack carries the full load of the actuator directly and so the driving pinion is usually small, so that the gear ratio reduces the torque required. This force, thus torque, may still be substantial and so it is common for their to be a reduction gear immediately before this by either a gear or worm gear reduction. Rack gears have a higher ratio, thus require a greater driving torque, than screw actuators.
 
 # ROPE AND PULLEY DRIVE
-![chinmay](https://upload.wikimedia.org/wikipedia/commons/e/e9/Four_pulleys.svg)
+ fig [16]
+dia/commons/e/e9/Four_p![chinmay](https://upload.wikimedia.org/wikipeulleys.svg)
   A rope and pulley system-that is, a block and tackle is characterized by the use of a single continuous rope to transmit a tension force around one or more pulleys to lift or move a load-the rope may be a light line or a strong cable. This system is included in the list of simple machines identified by renaissance scientists.
 
 If the rope and pulley system does not dissipate or store energy, then it's mechanical advantage is the number of parts of the rope that act on the load. This can be shown as follows.
@@ -270,6 +276,7 @@ If the rope and pulley system does not dissipate or store energy, then it's mech
 3. Compound
 
 #  IR SENSORS
+fig [17]
 ![chinmay](https://upload.wikimedia.org/wikipedia/commons/d/da/Infrared_Transceiver_Circuit.jpg)
  IR sensors or infrared sensors are light based sensor that are used in various applications like proximity and object detection. IR Sensors are used as proximity sensors in almost all mobile phones.
 
@@ -301,6 +308,15 @@ If the rope and pulley system does not dissipate or store energy, then it's mech
 * fig [7]![chinmay](https://c1.staticflickr.com/1/371/18816415465_76245dd9f8_b.jpg)
 *fig[8]https://upload.wikimedia.org/wikipedia/commons/4/4f/Kleinbahn_H0_scale_model_railway_original_DC_Motor_and_worm_gears.jpg
 *fig[9]https://upload.wikimedia.org/wikipedia/commons/4/4f/Kleinbahn_H0_scale_model_railway_original_DC_Motor_and_worm_gears.jpg
+ * fig [10][chinmay ](https://upload.wikimedia.org/wikipedia/commons/f/f4/DC_Motor.jpg)
+ * fig [11] https://c1.staticflickr.com/1/623/32274695186_01078d8914_b.jpg
+ * fig [12](https://www.electrokit.com/uploads/productimage/41010/41010629.jpg)
+ * fig [13](https://www.electrokit.com/uploads/productimage/41010/41010629.jpg)
+ * fig [14](https://www.electrokit.com/uploads/productimage/41010/41010629.jpg)
+ * fig [15](https://5.imimg.com/data5/TG/LQ/MY-23422471/rack-pinions-500x500.jpg)
+ * fig [16]dia/commons/e/e9/Four_p![chinmay](https://upload.wikimedia.org/wikipeulleys.svg)
+ * fig [17]![chinmay](https://upload.wikimedia.org/wikipedia/commons/d/da/Infrared_Transceiver_Circuit.jpg)
+
 https://www.nasa.gov/audience/for students/5-8/features/.../what-is-a-helicopter/58.html 
 
 
