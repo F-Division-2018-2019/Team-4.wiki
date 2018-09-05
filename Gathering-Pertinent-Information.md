@@ -86,9 +86,10 @@ Standard robot units conveyors include ,belt conveyers ,modular belt conveyer , 
 
 ##  Arduino Uno 
 
-![chinmay](https://upload.wikimedia.org/wikipedia/commons/5/52/2_dc_motor.png
- fig[6]
- arduino is a widely used open source micro controller board based on micro chip,ATmega328P micro controller and developed  
+![](https://upload.wikimedia.org/wikipedia/commons/5/52/2_dc_motor.png)
+ 
+fig[6]
+ Arduino is a widely used open source micro controller board based on micro chip,ATmega328P micro controller and developed  
 by Arduino.cc.[2][3].The board is equipped with sets of digital and analog input / output (I/O)[ins that may be interfaced to various expansion boards(shields)and other circuits .[1]The board features 14 digital pins and 6 analog pins.It is programmable with the arduino IDE(Integrated Development Environment)via a type  B USB cable.[4].It can be powered by a USB cable or by an external 9 volt battery,though it accepts voltages between 7 and 20 volts.It is also similar to the arduino nano and Leonardo.[5][6].
  Uses of arduino  uno for engineering students has a great benefit in creating their own projects and working model. Arduino board was designed in the Interaction Design Institute Intended  for students without a background in electronics and programming concept. Arduino board is an open source platform used to make electronics projects.It consists of both micro controller and part of the software or Integrated Development Environment(IDE) that runs on your P.C ,used to write and upload computer code to the physical board.The platform of an arduino has become very famous with designer or students just starting out with electronics ,and for excellent cause .
 # Types of arduino boards 
