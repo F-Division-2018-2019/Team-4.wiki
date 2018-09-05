@@ -310,6 +310,7 @@ fig [17]
 
  #  UITRASONIC SENSORS
 fig[18]
+![fig [18]](https://previews.123rf.com/images/kostiuchenko/kostiuchenko1504/kostiuchenko150400049/39574215-rotor-van-elektrische-motor-close-up-ge%C3%AFsoleerd-op-een-witte-achtergrond.jpg)
 ![](https://upload.wikimedia.org/wikipedia/commons/1/17/HC_SR04_Ultrasonic_sensor_1480319_20_21_HDR_Enhancer.jpg)
  An Ultrasonic sensor is a non-contact type device that can be used to measure distance as well as velocity of an object. An Ultrasonic sensor works based on the properties of the sound waves with frequency greater than that of the human audible range.
 
