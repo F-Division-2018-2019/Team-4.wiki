@@ -5,7 +5,7 @@ Designers: Priya , Kaveri , Deepa , Manojkumar , Chinmay.
 
 Clients: Mr.Sanjeev
 
-Users: Civilians
+Users: skilled workers
 
 | QUESTION SUCH AS | THIS QUESTION HELPS THE DESIGNER TO IDENTIFY |
 | ---------------- | ----------------------------------- |
@@ -60,22 +60,24 @@ Ranking the objectives in the order of decreasing value of importance and the li
 
 ## Identify constraints
 
-1. Length of the device should not exceed 5 feet.
-2. Machine should lift a minimum weight of 100 gm.
+1. the overall dimension of the machine should not exceed 9/5/12 inches. 
+2. Machine should lift a minimum weight of 200 gm.
 3. device should be fixed to one place.
 4. the cost of the device should not exceed Rs.4000
+5. the dimension of cargo is 10*10 cm.
+6. the maximum height that the device can reach is 5 feet.
 
 ## Version 1.2
- design a device for the shifting of carton cargo from one building to other.the machine should be user friendly,safe to use,have more working efficiency with the sensibility of cargo.the length of the machine is 5 feet and it could cost less than Rs.4000 
+ design a device for the shifting of carton cargo from one building to other.the machine should be user friendly,safe to use,have more working efficiency with the sensibility of cargo.the overall dimension of the machine should not exceed 9*5*12 inches,dimension of the cargo is 10*10 cm and it could cost less than Rs.4000 and able to lift the minimum weight of 200 gm
 
 ## Identify functions
 1. The device must be automatic.
 2. The machine should lift cargo from different floors.
-3. the machine should understand the coding language. 
-4. the machine should consume less energy.
+3. the machine should indicate the process of completion. 
+
 
 ## Revised Problem Definition:
-  design a device for the lifting of cargo which is placed at different floors using sensors.the length of the machine should be 5 feet,device must be affordable,less energy consuming,user friendly,easily handled.the device should lift the minimum weight of 200gmand cost's less than Rs.4000.
+  design a device for the lifting of cargo which is placed at different floors using sensors automatically.overall dimension the the device is 9*5*12 inches,device must be affordable,less energy consuming,user friendly ,portable,affordable easily handled.the device should lift the minimum weight of 200 gm which is kept at different floors and should indicate the process of completion.the budget of the machine should not exceed Rs.40000 and should reach the maximum height of 5 feet. 
 
 
 
