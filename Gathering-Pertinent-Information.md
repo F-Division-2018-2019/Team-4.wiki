@@ -324,19 +324,19 @@ fig[18]
 # REFERENCES:
 * fig [1]https://cdn.pixabay.com/photo/2018/07/09/07/26/drones-images-3525497_960_720.jpg
 * fig [2]https://cdn.pixabay.com/photo/2018/07/09/07/26/drones-images-3525497_960_720.jpg
-* fig [3](https://upload.wikimedia.org/wikipedia/commons/8/89/Pick_and_place_internals_of_surface_mount_machine.JPG)
-* fig [4](https://upload.wikimedia.org/wikipedia/commons/3/3b/Carton_Conveyor.jpg)
+* fig [3]https://upload.wikimedia.org/wikipedia/commons/8/89/Pick_and_place_internals_of_surface_mount_machine.JPG
+* fig [4]https://upload.wikimedia.org/wikipedia/commons/3/3b/Carton_Conveyor.jpg
 * fig [5]https://media.defense.gov/2011/Jun/10/2000248015/780/780/0/110610-F-NQ307-017.JPG!                               
-* fig [6](https://upload.wikimedia.org/wikipedia/commons/5/52/2_dc_motor.png
-* fig [7]![chinmay](https://c1.staticflickr.com/1/371/18816415465_76245dd9f8_b.jpg)
+* fig [6]https://upload.wikimedia.org/wikipedia/commons/5/52/2_dc_motor.png
+* fig [7]https://c1.staticflickr.com/1/371/18816415465_76245dd9f8_b.jpg
 *fig[8]https://upload.wikimedia.org/wikipedia/commons/4/4f/Kleinbahn_H0_scale_model_railway_original_DC_Motor_and_worm_gears.jpg
 *fig[9]https://upload.wikimedia.org/wikipedia/commons/4/4f/Kleinbahn_H0_scale_model_railway_original_DC_Motor_and_worm_gears.jpg
- * fig [10][chinmay ](https://upload.wikimedia.org/wikipedia/commons/f/f4/DC_Motor.jpg)
- * fig [11] https://c1.staticflickr.com/1/623/32274695186_01078d8914_b.jpg
- * fig [12](https://www.electrokit.com/uploads/productimage/41010/41010629.jpg)
- * fig [13](https://www.electrokit.com/uploads/productimage/41010/41010629.jpg)
- * fig [14](https://www.electrokit.com/uploads/productimage/41010/41010629.jpg)
- * fig [15](https://5.imimg.com/data5/TG/LQ/MY-23422471/rack-pinions-500x500.jpg)
+ * fig [10]https://upload.wikimedia.org/wikipedia/commons/f/f4/DC_Motor.jpg
+ * fig [11]https://c1.staticflickr.com/1/623/32274695186_01078d8914_b.jpg
+ * fig [12]https://www.electrokit.com/uploads/productimage/41010/41010629.jpg
+ * fig [13]https://www.electrokit.com/uploads/productimage/41010/41010629.jpg
+ * fig [14]https://www.electrokit.com/uploads/productimage/41010/41010629.jpg
+ * fig [15]https://5.imimg.com/data5/TG/LQ/MY-23422471/rack-pinions-500x500.jpg
  * fig [16]dia/commons/e/e9/Four_p![chinmay](https://upload.wikimedia.org/wikipeulleys.svg)
  * fig [17]![chinmay](https://upload.wikimedia.org/wikipedia/commons/d/da/Infrared_Transceiver_Circuit.jpg)
  * fig [18](https://upload.wikimedia.org/wikipedia/commons/1/17/HC_SR04_Ultrasonic_sensor_1480319_20_21_HDR_Enhancer.jpg)
