@@ -4,6 +4,9 @@
 
 # Conveyor
  Robot units builds custom made conveyers to your exact specification. We offer a standard range of belt conveyer which cover about 80% customer needs because we keep all components to build those conveyer in house we are able to deliver custom built belt conveyers within 7 days . Our standard components allow  us to build customer specified units from 40mm wide to 1200mm wide with a length of 6m .
-Standard robot units conveyors include ,belt conveyers ,modular belt conveyer , timing belt conveyor .Other conveyer built by robot units are curved modular conveyer ,chain conveyer ,  pallet conveyer.   
+Standard robot units conveyors include ,belt conveyers ,modular belt conveyer , timing belt conveyor .Other conveyer built by robot units are curved modular conveyer ,chain conveyer ,  pallet conveyer. 
+ 
+# Rope Robot 
+ It is a robot that climbs along a rope and therefore can move across the space through a rope.This robot needs only a d.c motor and two servo motor for the climbing operation .The advantage of the proposed robot are low energy consumption, low cost and easy to control build .This research is focused on the mechanical design and implementation of the robot.During development stage ,this proposed robot design was tested with two task and had been used in rope climbing completion in robotic competation in Malaysia .The result of competation was very encouraging and proved  
 
 #
