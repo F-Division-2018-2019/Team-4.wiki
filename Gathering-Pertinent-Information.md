@@ -32,16 +32,10 @@ The greatest demand in day to day life has increased for robotic machines ,due t
  # Drones
 working:the propeller converts the motion into lifting power.because of the special shape of the blades, air pressure is uneven on two sides while they are in motion,the principle can be easily modeled by the  newtons third law and Bernoulli's principle  
 
-[info graphics] how do drones work?- UAV COACH
-Https://uavcoach.com/infograpics-drones-work/
-
  # Helicopter
- lift is usually made by wings.wings create lift because a relationship called the Bernoulli principle. an air plane must fly fast to move enough air its over wings to provide lift. a helicopter moves over its rotor by spinning its blades.
-lift,drag,thrust and weight.
-the force needed to keep an aircraft in the air is called "lift".it is produced by air flowing over the wings.the shape of the wings is designed in such a way that the air flowing over the top surface has to travel further and it therefore travels faster than the air under the wing. this causes the pressure of the air wing to be lower at the top and so effectively the wing and therefore the aircraft-is sucked up by this lower pressure.
-
-working system of helicopter;
-https://www.nasa.gov/audience/for students/5-8/features/.../what-is-a-helicopter/58.html 
+ lift is usually made by wings. Wings create lift because a relationship called the Bernoulli principle. an air plane must fly fast to move enough air its over wings to provide lift. a helicopter moves over its rotor by spinning its blades.
+lift, drag, thrust and weight.
+the force needed to keep an aircraft in the air is called "lift".it is produced by air flowing over the wings. The shape of the wings is designed in such a way that the air flowing over the top surface has to travel further and it therefore travels faster than the air under the wing. this causes the pressure of the air wing to be lower at the top and so effectively the wing and therefore the aircraft-is sucked up by this lower pressure.
    
 # Pick and place robot
  Robotic pick and automation speeds up the process of picking parts up and placing them in new location ,increasing production rate. With many end of arm tooling option available, pick and place robot can be customized to fit specific production requirements. Moving large , small ,heavy or hard to handle products can be an easy task to automate in the factory line . Consistency is also a benefit of using a pic and place system The robot can be easily programmed and tooled 
@@ -82,15 +76,15 @@ unlike most earlier programmable circuit boards, the arduino does not require th
 
 # Robot grippers
  ![chinmay](https://c1.staticflickr.com/1/371/18816415465_76245dd9f8_b.jpg)
- Robot grippers is used in engineering  for automating a process.Gripper is not cheap,that it will effectively work and its specific programming and adaptation is resource consuming .
+ Robot grippers is used in engineering  for automating a process. Gripper is not cheap, that it will effectively work and its specific programming and adaptation is resource consuming .
  # Types of robot gripper
  * Robot grippers with 2 fingers
-  These are the simplest robot gripper , suitable for many industrial products and easy to manufacture. Within this group ,different alternatives can be found with opening control,pressure control,distance control in opening and closing,picking up pieces by inserting the two fingers inside a hole.They can also have pneumatic or electric actuation.
+  These are the simplest robot gripper , suitable for many industrial products and easy to manufacture. Within this group ,different alternatives can be found with opening control, pressure, control, distance control in opening and closing, picking up pieces by inserting the two fingers inside a hole. They can also have pneumatic or electric actuation.
  * Robot gripper with 2 fingers 
- These are simplest robot gripper ,suitable for many industrial products and easy to manufacture.Within this group ,different alternatives can be found with opening control ,pressure control,distance control in opening and closing ,picking p pieces by inserting the two fingers inside a hole .They can also have pneumatic or electric actuation.
+ These are simplest robot gripper ,suitable for many industrial products and easy to manufacture. Within this group ,different alternatives can be found with opening control ,pressure control, distance control in opening and closing ,picking p pieces by inserting the two fingers inside a hole .They can also have pneumatic or electric actuation.
  * Robot grippers with 3 fingers 
   This type of robot gripper is not used that often since most automation causes can be solved with a two finger gripper.
-  However ,when it is necessary to pick up delicate objects with strength and precision, three fingers grippers are the solution.Besides they adopt even better to non-flat surfaces with articulated fingers.Some examples are Robotiq for UR,Kinova and Robo Cylinder from IAI.
+  However ,when it is necessary to pick up delicate objects with strength and precision, three fingers grippers are the solution. Besides they adopt even better to non-flat surfaces with articulated fingers.Some examples are Robotiq for UR, Kinova and Robo Cylinder from IAI.
  
 * Robot grippers with flexible fingers 
 
@@ -108,11 +102,8 @@ An electric motor is an electrical machine that converts electrical energy into 
 # Servo motor
  A servo motors is a rotary actuator or linear actuator that allows for precise control of angular or linear position ,velocity and angular or linear position ,velocity and acceleration.It consist of suitable motor coupled to a sensor for position feedback.Servo motor are not a specific class of motor although the term servo motor is often used to refer to a motor suitable for use in a a closed loop control system. Servo motors are used in application such as robotics ,CNC machinery or automated manufacturing.
 
-![chinmay](https://upload.wikimedia.org/wikipedia/commons/a/a1/Encoder_incremental_Dynapar_B58N.jpg)
 # Stepper motor
  A stepper motor is a brushless D.C electric motor that divides a full rotation into number of equal steps.The motors position can then be commanded to move and hold at one of these steps without any position sensor for feedback as long as the motor is carefully sized to a application in respect to torque and speed. 
- 
-![chinmay](https://c1.staticflickr.com/2/1631/24426762469_0335a2907d_z.jpg) 
 
 # TWO CHANNEL RELAY BOARD
  Relay breakout board helps to switch AC devices. It has two channels that it can switch. It is compatible with Arduino, AVR,PIC and other microcontrollers. For example the relay operates on 12V DC, hence you need to connect a 12V input to drive it.
@@ -122,7 +113,7 @@ An electric motor is an electrical machine that converts electrical energy into 
  * The on board relay can handle current up to 10A.
 
 # RACK AND PINION
- ![chinmay](https://upload.wikimedia.org/wikipedia/commons/e/ee/Rack_and_Pinion_valve.jpg)
+
   A rack and pinion is type of linear actuator that comprises a pair of gears which convert rotational motion into linear motion. A circular gear called "the pinion" engages teeth on a linear "gear" bar called "the rack", rotational motion applied with the pinion causes the rack to move relative to the pinion, there by translating the rotational motion of the pinion into linear motion.
 
 For example, in a rack railway, the rotation of a pinion mounted on a locomotive or a railcar engages a rack between the rails and forces a train up a steep slope.
@@ -165,7 +156,7 @@ If the rope and pulley system does not dissipate or store energy, then it's mech
  Different applications where IR Sensor is implemented are Mobile phones, Robots, Industrial assembly, Automobiles etc.
 
  #  UITRASONIC SENSORS
-![chinmay](https://upload.wikimedia.org/wikipedia/commons/d/d9/Stepper_Motor_11.jpg)
+
  An Ultrasonic sensor is a non-contact type device that can be used to measure distance as well as velocity of an object. An Ultrasonic sensor works based on the properties of the sound waves with frequency greater than that of the human audible range.
 
  Using the time of flight of the sound wave, an Ultrasonic sensor can measure the distance of the objects (similar to SONAR). The Doppler Shift property of the sound wave is used to measure the velocity of an object.
@@ -176,6 +167,14 @@ If the rope and pulley system does not dissipate or store energy, then it's mech
 ![chinmay](https://upload.wikimedia.org/wikipedia/commons/5/5a/Final_render_pic_on_breadboard.png)
  A Breadboard is a construction base for prototyping of electronics. Originally it was literally a breadboard , a polished piece of wood user for slicing bread. Because the solderless beardboard does not require soldering, it is reusable. This makes it easy to use for creating temporary prototypes and experimenting with circuit design. For this reason, solderless breadboard are also popular with students and in technological education. Older breadboard types did not have this property. A stripboard and similar prototyping printed circuits boards, which are used to build semi-permanent soldered prototypes or one-offs, cannot easily be reused. A variety of electronic systems may be prototyped by using breadboards, from analog and digital circuits to complete central processing units(CPUs).
 
+# REFERENCES:
+
+working system of helicopter;
+https://www.nasa.gov/audience/for students/5-8/features/.../what-is-a-helicopter/58.html 
+
+
+[info graphics] how do drones work?- UAV COACH
+Https://uavcoach.com/infograpics-drones-work/
 
 
 
@@ -184,17 +183,13 @@ If the rope and pulley system does not dissipate or store energy, then it's mech
 
 
 
-
-
-
-'
  
 
 
 
 
 
- T
+ 
 
 
 
