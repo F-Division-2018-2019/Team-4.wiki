@@ -7,7 +7,7 @@ The greatest demand in day to day life has increased for robotic machines ,due t
 
 # DIY Projects:
 
-*  FlyingROS:
+## FlyingROS:
 
 https://create.arduino.cc/projecthub/AlexisTM/flyingros-19d26b?ref=tag&ref_id=drones&offset=19
 
@@ -24,7 +24,7 @@ Developed in this project :
 *	Web control interface
 To achieve the autonomous flight, the most crucial part is the localisation system. Therefore we chose to make this project public and share how to build the positioning system based on the RTK, Vision odometry,
 
-*  Simple Robotic Hand:
+##  Simple Robotic Hand:
 
 https://www.robotshop.com/letsmakerobots/simple-robotic-hand
 
@@ -63,27 +63,49 @@ Angular mechanism.
 When the hand is in horizontal position, the force required to move it up is at maximum. In this situation the angular mechanism provides the highest totque from the servo. At the starting point it is mathematically unlimited. In reality it moves 500g load plus main hand weight on 0,5 a long arm
 
 
-*  Ultrasonic Object Detection Project:
+## Ultrasonic Object Detection Project:
 
 https://www.youtube.com/watch?v=uTXIlk86afI
+ 
+ultra sonic object is a very effective system where it is used in a various industries where their are conveyor belts and the objects are taken from one end to other. this system is used to count the objects passing through a point with the help of ultra sonic sensors .the LCD screen is used detect the object in the sensor as well as the distance at the objects detected .the system produces the buzz sound after detection with a particular range and entire system is consisting of transformers.
+as the system turned on it senses the object within its range when the object comes nearer it detects and shows the distance at which the object is found and the buzz continuous as long as the object is in range.   
 
-*  How to make The Rope Car Robot:
+## How to make The Rope Car Robot:
 
 https://www.youtube.com/watch?v=h0R1OUNKOWg
 
-*  Line sensors for cheap Robots
+Throughout the history of robot development, most of the subjects are based on wheeled mobile robots and are moving on the floor. In this paper, a different kind of robot design, rope climbing robot, will be discussed. It is a robot that climbs along a rope and therefore can move across the space through the rope. This robot needs only a DC motor and two servo motors for the climbing operation. The advantages of the proposed robot are low energy consumption, low cost, easy to control and build. This research is focused on the mechanical design and implementation of the robot. During the development stage, this proposed robot design was tested with 2 tasks and had been used in a rope climbing competition for a robotic competition in Malaysia. The result of the competition was very encouraging and proved that the robot design is applicable. This rope climbing robot can be applied to transport goods in a factory or transport casualty in rescue operation.
+
+##  Line sensors for cheap Robots
 
 https://www.instructables.com/id/Line-Sensors-for-Cheap-Robots/
 
-*  Arduino Robot Arm:
+WORKING;
+this type of robot has 4 IR sensors that can scan the path. if the right and left sensors are of the same value and the values of them are different from the middle or front  sensor the robot is on the line and the motors running forward.else the robot is out of line so the robot keeps moving till one of the side sensor value changes than it turns to the direction that the sensor value is changed.
+STEPS
+* making the circuit boards 
+* soldering components
+* soldering all materials together
+* wheels
+* programming the robot
+* run
+* custom movement
+* working
+
+
+## Arduino Robot Arm:
 
 https://www.instructables.com/id/Arduino-Robot-Arm/
 
-*  How to make rope climbing robots:
+the entire arm will be designed from some scarp materials and servos.the arm has been built with cardboard's and the individual parts have been locked to servo motors  servo motors are serving as the joints of the robotic arm.
+servomotors are connected by arduino and connected to the PWM pin of arudino. their are eight buttons out of these four buttons are to control the four servo motors.one button is used for the clockwise rotation and the other button is used for anticlockwise of mini robot arm.
+    
+
+## How to make rope climbing robots:
 
 https://www.youtube.com/watch?v=kLzgBmsN5e8
 
-  
+  the rope climbing robot is one of the best alternative to reduce the workload of human beings and for the efficient working with the help of rope climbing robots its becoming more easy for human beings to transfer the objects from one place to other,from one building to other.rope robot has become very easy for the gripping purpose.it has many of its application in our day to day life 
 
 
 # Available Solution:
