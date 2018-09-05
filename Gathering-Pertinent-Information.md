@@ -7,14 +7,35 @@ The greatest demand in day to day life has increased for robotic machines ,due t
 
 # DIY Projects:
 
-*  https://create.arduino.cc/projecthub/AlexisTM/flyingros-19d26b?ref=tag&ref_id=drones&offset=19
-*  https://www.robotshop.com/letsmakerobots/simple-robotic-hand
-*  https://www.youtube.com/watch?v=uTXIlk86afI
-*  https://www.youtube.com/watch?v=h0R1OUNKOWg
-*  https://www.instructables.com/id/Line-Sensors-for-Cheap-Robots/
-*  https://www.instructables.com/id/Arduino-Robot-Arm/
-*  https://www.youtube.com/watch?v=kLzgBmsN5e8
-*  https://www.youtube,com/watch?v=oXhh4NdWue0
+*  FlyingROS:
+
+https://create.arduino.cc/projecthub/AlexisTM/flyingros-19d26b?ref=tag&ref_id=drones&offset=19
+
+*  Simple Robotic Hand:
+
+https://www.robotshop.com/letsmakerobots/simple-robotic-hand
+
+*  Ultrasonic Object Detection Project:
+
+https://www.youtube.com/watch?v=uTXIlk86afI
+
+*  How to make The Rope Car Robot:
+
+https://www.youtube.com/watch?v=h0R1OUNKOWg
+
+*  Line sensors for cheap Robots
+
+https://www.instructables.com/id/Line-Sensors-for-Cheap-Robots/
+
+*  Arduino Robot Arm:
+
+https://www.instructables.com/id/Arduino-Robot-Arm/
+
+*  How to make rope climbing robots:
+
+https://www.youtube.com/watch?v=kLzgBmsN5e8
+
+  
 
 
 # Available Solution:
