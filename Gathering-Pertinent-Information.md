@@ -287,6 +287,7 @@ fig [17]
  Different applications where IR Sensor is implemented are Mobile phones, Robots, Industrial assembly, Automobiles etc.
 
  #  UITRASONIC SENSORS
+fig[18]
 ![](https://upload.wikimedia.org/wikipedia/commons/1/17/HC_SR04_Ultrasonic_sensor_1480319_20_21_HDR_Enhancer.jpg)
  An Ultrasonic sensor is a non-contact type device that can be used to measure distance as well as velocity of an object. An Ultrasonic sensor works based on the properties of the sound waves with frequency greater than that of the human audible range.
 
@@ -295,6 +296,7 @@ fig [17]
  For example: Arduino based Range Finder is a simple project using Ultrasonic Senor i.e. Portable ultrasonic range meter.
 
 # BREADBOARD
+ fig[19]
 ![chinmay](https://upload.wikimedia.org/wikipedia/commons/5/5a/Final_render_pic_on_breadboard.png)
  A Breadboard is a construction base for prototyping of electronics. Originally it was literally a breadboard , a polished piece of wood user for slicing bread. Because the solderless beardboard does not require soldering, it is reusable. This makes it easy to use for creating temporary prototypes and experimenting with circuit design. For this reason, solderless breadboard are also popular with students and in technological education. Older breadboard types did not have this property. A stripboard and similar prototyping printed circuits boards, which are used to build semi-permanent soldered prototypes or one-offs, cannot easily be reused. A variety of electronic systems may be prototyped by using breadboards, from analog and digital circuits to complete central processing units(CPUs).
 
@@ -316,6 +318,8 @@ fig [17]
  * fig [15](https://5.imimg.com/data5/TG/LQ/MY-23422471/rack-pinions-500x500.jpg)
  * fig [16]dia/commons/e/e9/Four_p![chinmay](https://upload.wikimedia.org/wikipeulleys.svg)
  * fig [17]![chinmay](https://upload.wikimedia.org/wikipedia/commons/d/da/Infrared_Transceiver_Circuit.jpg)
+ * fig [18](https://upload.wikimedia.org/wikipedia/commons/1/17/HC_SR04_Ultrasonic_sensor_1480319_20_21_HDR_Enhancer.jpg)
+ * fig [19](https://upload.wikimedia.org/wikipedia/commons/5/5a/Final_render_pic_on_breadboard.png)
 
 https://www.nasa.gov/audience/for students/5-8/features/.../what-is-a-helicopter/58.html 
 
