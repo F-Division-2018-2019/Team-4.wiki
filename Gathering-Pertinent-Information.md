@@ -102,6 +102,23 @@ An electric motor is an electrical machine that converts electrical energy into 
 # Servo motor
  A servo motors is a rotary actuator or linear actuator that allows for precise control of angular or linear position ,velocity and angular or linear position ,velocity and acceleration.It consist of suitable motor coupled to a sensor for position feedback.Servo motor are not a specific class of motor although the term servo motor is often used to refer to a motor suitable for use in a a closed loop control system. Servo motors are used in application such as robotics ,CNC machinery or automated manufacturing.
 
+# Servo motor(SG90):
+
+ wire configuration of the servo motor(SG90)
+1. Brown: Ground wire connected to the ground of system.
+2. Red: Powers the motor typically +5V is used.
+3. Orange: PWM signal is given in through this wire to drive the motor.
+
+# SG90 Features:
+*Operating voltage is +5V typically
+*Torque: 2.5kg/cm
+*Operating speed is 0.1 second/60(degree)
+*Gear type:plastic
+*Rotation:0(degree)-180(degree)
+*Weight of motor:9 gram
+*Package includes gear horns and screws
+ 
+
 # Stepper motor
  A stepper motor is a brushless D.C electric motor that divides a full rotation into number of equal steps.The motors position can then be commanded to move and hold at one of these steps without any position sensor for feedback as long as the motor is carefully sized to a application in respect to torque and speed. 
 
