@@ -30,27 +30,31 @@ The greatest demand in day to day life has increased for robotic machines ,due t
 ## Conveyor:
 
  # Drones
-![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_ykCIhW7jRY1XjezQuEuBABsPOmAaOPdf9kVgRDvCF-rR93kK)
-working:the propeller converts the motion into lifting power.because of the special shape of the blades, air pressure is uneven on two sides while they are in motion,the principle can be easily modeled by the  newtons third law and Bernoulli's principle  
+ ![fig 1](https://cdn.pixabay.com/photo/2018/07/09/07/26/drones-images-3525497_960_720.jpg)
+    [fig 1] 
+working:the propeller converts the are in motion,the principle can be easily modeled by the  newtons third law and Bernoulli's principle  
 
  # Helicopter
 ![](https://www.publicdomainpictures.net/pictures/20000/velka/police-helicopter-8712919948643Mk.jpg)
- lift is usually made by wings. Wings create lift because a relationship called the Bernoulli principle. an air plane must fly fast to move enough air its over wings to provide lift. a helicopter moves over its rotor by spinning its blades.
+[fig 2]                                                                                                                 lift is usually made by wings. Wings create lift because a relationship called the Bernoulli principle. an air plane must fly fast to move enough air its over wings to provide lift. a helicopter moves over its rotor by spinning its blades.
 lift, drag, thrust and weight.
 the force needed to keep an aircraft in the air is called "lift".it is produced by air flowing over the wings. The shape of the wings is designed in such a way that the air flowing over the top surface has to travel further and it therefore travels faster than the air under the wing. this causes the pressure of the air wing to be lower at the top and so effectively the wing and therefore the aircraft-is sucked up by this lower pressure.
    
 # Pick and place robot
 ![](https://upload.wikimedia.org/wikipedia/commons/8/89/Pick_and_place_internals_of_surface_mount_machine.JPG)
+  fig [3]
  Robotic pick and automation speeds up the process of picking parts up and placing them in new location ,increasing production rate. With many end of arm tooling option available, pick and place robot can be customized to fit specific production requirements. Moving large , small ,heavy or hard to handle products can be an easy task to automate in the factory line . Consistency is also a benefit of using a pic and place system The robot can be easily programmed and tooled 
  to provide multiple application if required . An increase in output with a pick and place robot offer long term savings to companies, with advancement in technology and affordability of robots, more pick and place robotic cells are being installed for automation application.
 
 # Conveyor
 ![](https://upload.wikimedia.org/wikipedia/commons/3/3b/Carton_Conveyor.jpg)
+ fig [4]
  Robot units builds custom made conveyers to your exact specification. We offer a standard range of belt conveyer which cover about 80% customer needs because we keep all components to build those conveyer in house we are able to deliver custom built belt conveyers within 7 days . Our standard components allow  us to build customer specified units from 40mm wide to 1200mm wide with a length of 6m .
 Standard robot units conveyors include ,belt conveyers ,modular belt conveyer , timing belt conveyor .Other conveyer built by robot units are curved modular conveyer ,chain conveyer ,  pallet conveyer. 
  
 # Rope Robot 
-
+![fig 5](https://media.defense.gov/2011/Jun/10/2000248015/780/780/0/110610-F-NQ307-017.JPG)
+ fig [5]
  It is a robot that climbs along a rope and therefore can move across the space through a rope.This robot needs only a d.c motor and two servo motor for the climbing operation .The advantage of the proposed robot are low energy consumption, low cost and easy to control build .This research is focused on the mechanical design and implementation of the robot.During development stage ,this proposed robot design was tested with two task and had been used in rope climbing completion in robotic competation in Malaysia .The result of competation was very encouraging and proved  
 
 
@@ -61,7 +65,8 @@ Standard robot units conveyors include ,belt conveyers ,modular belt conveyer , 
 
 ##  Arduino Uno 
 
-![chinmay](https://upload.wikimedia.org/wikipedia/commons/5/52/2_dc_motor.png)
+![chinmay](https://upload.wikimedia.org/wikipedia/commons/5/52/2_dc_motor.png
+ fig[6]
  arduino is a widely used open source micro controller board based on micro chip,ATmega328P micro controller and developed  
 by Arduino.cc.[2][3].The board is equipped with sets of digital and analog input / output (I/O)[ins that may be interfaced to various expansion boards(shields)and other circuits .[1]The board features 14 digital pins and 6 analog pins.It is programmable with the arduino IDE(Integrated Development Environment)via a type  B USB cable.[4].It can be powered by a USB cable or by an external 9 volt battery,though it accepts voltages between 7 and 20 volts.It is also similar to the arduino nano and Leonardo.[5][6].
  Uses of arduino  uno for engineering students has a great benefit in creating their own projects and working model. Arduino board was designed in the Interaction Design Institute Intended  for students without a background in electronics and programming concept. Arduino board is an open source platform used to make electronics projects.It consists of both micro controller and part of the software or Integrated Development Environment(IDE) that runs on your P.C ,used to write and upload computer code to the physical board.The platform of an arduino has become very famous with designer or students just starting out with electronics ,and for excellent cause .
@@ -81,6 +86,7 @@ unlike most earlier programmable circuit boards, the arduino does not require th
 
 # Robot grippers
  ![chinmay](https://c1.staticflickr.com/1/371/18816415465_76245dd9f8_b.jpg)
+ fig [7]
  Robot grippers is used in engineering  for automating a process. Gripper is not cheap, that it will effectively work and its specific programming and adaptation is resource consuming .
  # Types of robot gripper
  * Robot grippers with 2 fingers
@@ -92,12 +98,14 @@ unlike most earlier programmable circuit boards, the arduino does not require th
   However ,when it is necessary to pick up delicate objects with strength and precision, three fingers grippers are the solution. Besides they adopt even better to non-flat surfaces with articulated fingers.Some examples are Robotiq for UR, Kinova and Robo Cylinder from IAI.
  
 * Robot grippers with flexible fingers 
-
+![fig [8](https://upload.wikimedia.org/wikipedia/commons/4/4f/Kleinbahn_H0_scale_model_railway_original_DC_Motor_and_worm_gears.jpg)
 * Big robot grippers for palletizing 
 
 * Semi-professional 3D printed Robot grippers
     
- # D.C Geared Motor 
+ # D.C Geared Motor
+ ![fig [9]](https://upload.wikimedia.org/wikipedia/commons/4/4f/Kleinbahn_H0_scale_model_railway_original_DC_Motor_and_worm_gears.jpg)
+  
  A geared D.C motor has a greater assembly attached to a the motor .The motor has great assembly attached to the motor is counted in terms of rotations of the shaft per minute and it is termed as RPM.The gear assembly helps in increasing the torque and reducing the speed. 
 # Motor 
 An electric motor is an electrical machine that converts electrical energy into mechanical energy.Most electric motors operate through the interaction between the motors magnetic field and winding currents to generate force in the form of rotation.Electric motors can be powered by D.C current sources,such as from batteries,motor vehicles or rectifiers or by A.C sources such as from batteries ,motor vehicles or rectifiers by A.C sources such as power grid, inverters or electrical motors.An electric generator is mechanically identical to an electric motors , but operates in reverse direction ,accepting mechanical energy into electrical energy.
@@ -284,8 +292,15 @@ If the rope and pulley system does not dissipate or store energy, then it's mech
  A Breadboard is a construction base for prototyping of electronics. Originally it was literally a breadboard , a polished piece of wood user for slicing bread. Because the solderless beardboard does not require soldering, it is reusable. This makes it easy to use for creating temporary prototypes and experimenting with circuit design. For this reason, solderless breadboard are also popular with students and in technological education. Older breadboard types did not have this property. A stripboard and similar prototyping printed circuits boards, which are used to build semi-permanent soldered prototypes or one-offs, cannot easily be reused. A variety of electronic systems may be prototyped by using breadboards, from analog and digital circuits to complete central processing units(CPUs).
 
 # REFERENCES:
-
-working system of helicopter;
+* fig [1]https://cdn.pixabay.com/photo/2018/07/09/07/26/drones-images-3525497_960_720.jpg
+* fig [2]https://cdn.pixabay.com/photo/2018/07/09/07/26/drones-images-3525497_960_720.jpg
+* fig [3](https://upload.wikimedia.org/wikipedia/commons/8/89/Pick_and_place_internals_of_surface_mount_machine.JPG)
+* fig [4](https://upload.wikimedia.org/wikipedia/commons/3/3b/Carton_Conveyor.jpg)
+* fig [5]https://media.defense.gov/2011/Jun/10/2000248015/780/780/0/110610-F-NQ307-017.JPG!                               
+* fig [6](https://upload.wikimedia.org/wikipedia/commons/5/52/2_dc_motor.png
+* fig [7]![chinmay](https://c1.staticflickr.com/1/371/18816415465_76245dd9f8_b.jpg)
+*fig[8]https://upload.wikimedia.org/wikipedia/commons/4/4f/Kleinbahn_H0_scale_model_railway_original_DC_Motor_and_worm_gears.jpg
+*fig[9]https://upload.wikimedia.org/wikipedia/commons/4/4f/Kleinbahn_H0_scale_model_railway_original_DC_Motor_and_worm_gears.jpg
 https://www.nasa.gov/audience/for students/5-8/features/.../what-is-a-helicopter/58.html 
 
 
