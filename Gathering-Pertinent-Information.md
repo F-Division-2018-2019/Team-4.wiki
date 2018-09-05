@@ -30,22 +30,27 @@ The greatest demand in day to day life has increased for robotic machines ,due t
 ## Conveyor:
 
  # Drones
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_ykCIhW7jRY1XjezQuEuBABsPOmAaOPdf9kVgRDvCF-rR93kK)
 working:the propeller converts the motion into lifting power.because of the special shape of the blades, air pressure is uneven on two sides while they are in motion,the principle can be easily modeled by the  newtons third law and Bernoulli's principle  
 
  # Helicopter
+![](https://www.publicdomainpictures.net/pictures/20000/velka/police-helicopter-8712919948643Mk.jpg)
  lift is usually made by wings. Wings create lift because a relationship called the Bernoulli principle. an air plane must fly fast to move enough air its over wings to provide lift. a helicopter moves over its rotor by spinning its blades.
 lift, drag, thrust and weight.
 the force needed to keep an aircraft in the air is called "lift".it is produced by air flowing over the wings. The shape of the wings is designed in such a way that the air flowing over the top surface has to travel further and it therefore travels faster than the air under the wing. this causes the pressure of the air wing to be lower at the top and so effectively the wing and therefore the aircraft-is sucked up by this lower pressure.
    
 # Pick and place robot
+![](https://upload.wikimedia.org/wikipedia/commons/8/89/Pick_and_place_internals_of_surface_mount_machine.JPG)
  Robotic pick and automation speeds up the process of picking parts up and placing them in new location ,increasing production rate. With many end of arm tooling option available, pick and place robot can be customized to fit specific production requirements. Moving large , small ,heavy or hard to handle products can be an easy task to automate in the factory line . Consistency is also a benefit of using a pic and place system The robot can be easily programmed and tooled 
  to provide multiple application if required . An increase in output with a pick and place robot offer long term savings to companies, with advancement in technology and affordability of robots, more pick and place robotic cells are being installed for automation application.
 
 # Conveyor
+![](https://upload.wikimedia.org/wikipedia/commons/3/3b/Carton_Conveyor.jpg)
  Robot units builds custom made conveyers to your exact specification. We offer a standard range of belt conveyer which cover about 80% customer needs because we keep all components to build those conveyer in house we are able to deliver custom built belt conveyers within 7 days . Our standard components allow  us to build customer specified units from 40mm wide to 1200mm wide with a length of 6m .
 Standard robot units conveyors include ,belt conveyers ,modular belt conveyer , timing belt conveyor .Other conveyer built by robot units are curved modular conveyer ,chain conveyer ,  pallet conveyer. 
  
 # Rope Robot 
+
  It is a robot that climbs along a rope and therefore can move across the space through a rope.This robot needs only a d.c motor and two servo motor for the climbing operation .The advantage of the proposed robot are low energy consumption, low cost and easy to control build .This research is focused on the mechanical design and implementation of the robot.During development stage ,this proposed robot design was tested with two task and had been used in rope climbing completion in robotic competation in Malaysia .The result of competation was very encouraging and proved  
 
 
@@ -110,19 +115,113 @@ An electric motor is an electrical machine that converts electrical energy into 
 3. Orange: PWM signal is given in through this wire to drive the motor.
 
 # SG90 Features:
+
 *Operating voltage is +5V typically
+
 *Torque: 2.5kg/cm
+
 *Operating speed is 0.1 second/60(degree)
+
 *Gear type:plastic
+
 *Rotation:0(degree)-180(degree)
+
 *Weight of motor:9 gram
+
 *Package includes gear horns and screws
  
 
 # Stepper motor
+
  A stepper motor is a brushless D.C electric motor that divides a full rotation into number of equal steps.The motors position can then be commanded to move and hold at one of these steps without any position sensor for feedback as long as the motor is carefully sized to a application in respect to torque and speed. 
 
+ # Unipolar motors:
+ 
+ A Unipolar stepper motor has one winding with center tap per phase. Each section winding is switched on for each direction of magnetic field. Since in this a magnetic pole can be reversed without switching the direction of current, the commutation circuit can be made very simple for each winding. Typically, given a phase, this center tap of each winding is made common: giving three leads per phase and six leads for a typical two phase motor. Often, these two phase commons are internally joined, so the motor has only five leads.
+
+# 28BYJ48- STEPPER MOTOR
+![](https://www.electrokit.com/uploads/productimage/41010/41010629.jpg)
+
+ The 28BYJ48 is a small stepper motor suitable for a large range of applications.
+
+ FEATURES: 
+
+* Rated voltage:5V DC 
+
+* Number of phase:4
+
+* Speed variation ratio:1/64
+
+* Stride angle-5.625(degree)/64
+
+* Frequency:100Hz
+
+* DC Resistance:50(ohm) + or - 7%
+
+* Idle in-traction frequency >600Hz
+
+* Idle out-traction frequency >1000Hz
+
+* In-traction torque >34.3mN.m (120Hz)
+
+* Self positioning torque >34.3mN.m 
+
+* Friction torque:600-1200 gf.cm
+
+* Pull in torque:300 gf .cm
+
+* Insulated resistance >10M(ohm)
+
+* Insulated electricity power: 600VAC/1mA/1s
+
+* Insulation grade:A
+
+* Rise in temperature <40K(120Hz)
+
+* Noise <35dB(120Hz, NO LOAD,10cm)
+
+* Model:28BYJ-48-5V
+
+
+
+ # Bipolar motors: 
+Bipolar motors have a single winding per phase. The current in a windings needs to be reversed in order to reverse a magnetic poles, so the driving circuit must be more complicated, typically with H-Bridge arrangement(however there are several off the shelf driver chips available to make this a simple affairs). There are two leads per phase, none are common.
+
+# NEMA17: 
+![](https://ae01.alicdn.com/kf/HTB1YWRJIXXXXXa_XpXXq6xXFXXXx/9deg-Nema-17-Bipolar-Stepper-Motor-0-9A-36Ncm-51oz-in-17HM15-0904S.jpg_640x640.jpg)
+ It is 4.2 kgcm stepper motor for a high torque applications.
+
+ FEATURES:
+
+* Step angle:1.8(degree)
+
+* Number of phase:2
+
+* Rated voltage:3.2V
+
+* Rated current:1.4A
+
+* Resistance per phase:2E
+
+* Inductance per phase:2.8 mH
+
+* Holding torque:4.2 kgcm
+
+* Weight:300 grams
+
+* Coil A:Yellow and Red
+
+* Coil B:Orange and Brown
+
+* Length without shaft:38mm
+
+* Shaft length:24mm
+
+* Width:42.3mm
+
+
 # TWO CHANNEL RELAY BOARD
+![](https://potentiallabs.com/cart/image/cache/2-ch-relay-module-1-800x800.jpg)
  Relay breakout board helps to switch AC devices. It has two channels that it can switch. It is compatible with Arduino, AVR,PIC and other microcontrollers. For example the relay operates on 12V DC, hence you need to connect a 12V input to drive it.
 
   RELAY SPECIFICATIONS:-
@@ -130,7 +229,7 @@ An electric motor is an electrical machine that converts electrical energy into 
  * The on board relay can handle current up to 10A.
 
 # RACK AND PINION
-
+![](https://5.imimg.com/data5/TG/LQ/MY-23422471/rack-pinions-500x500.jpg)
   A rack and pinion is type of linear actuator that comprises a pair of gears which convert rotational motion into linear motion. A circular gear called "the pinion" engages teeth on a linear "gear" bar called "the rack", rotational motion applied with the pinion causes the rack to move relative to the pinion, there by translating the rotational motion of the pinion into linear motion.
 
 For example, in a rack railway, the rotation of a pinion mounted on a locomotive or a railcar engages a rack between the rails and forces a train up a steep slope.
@@ -173,7 +272,7 @@ If the rope and pulley system does not dissipate or store energy, then it's mech
  Different applications where IR Sensor is implemented are Mobile phones, Robots, Industrial assembly, Automobiles etc.
 
  #  UITRASONIC SENSORS
-
+![](https://upload.wikimedia.org/wikipedia/commons/1/17/HC_SR04_Ultrasonic_sensor_1480319_20_21_HDR_Enhancer.jpg)
  An Ultrasonic sensor is a non-contact type device that can be used to measure distance as well as velocity of an object. An Ultrasonic sensor works based on the properties of the sound waves with frequency greater than that of the human audible range.
 
  Using the time of flight of the sound wave, an Ultrasonic sensor can measure the distance of the objects (similar to SONAR). The Doppler Shift property of the sound wave is used to measure the velocity of an object.
