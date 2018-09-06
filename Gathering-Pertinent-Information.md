@@ -11,7 +11,7 @@ The greatest demand in day to day life has increased for robotic machines ,due t
 
 ## FlyingROS:
 
-https://create.arduino.cc/projecthub/AlexisTM/flyingros-19d26b?ref=tag&ref_id=drones&offset=19
+ [19]https://create.arduino.cc/projecthub/AlexisTM/flyingros-19d26b?ref=tag&ref_id=drones&offset=19
 
 1.ABOUT THIS PROJECT
 Flyingros is built as a part of a collaborative project between UCL/Civil and Environmental Engineering department and MIT (Boston) which intends to demonstrate the feasibility of automated construction of buildings using multi-rotors.
@@ -28,7 +28,7 @@ To achieve the autonomous flight, the most crucial part is the localisation syst
 
 ##  Simple Robotic Hand:
 
-https://www.robotshop.com/letsmakerobots/simple-robotic-hand
+ [20]
 
 
 Basic movements:
@@ -66,21 +66,20 @@ When the hand is in horizontal position, the force required to move it up is at 
 
 ## Ultrasonic Object Detection Project:
 
-https://www.youtube.com/watch?v=uTXIlk86afI
+[21]
  
 Ultra sonic object is a very effective system where it is used in a various industries where their are conveyor belts and the objects are taken from one end to other. this system is used to count the objects passing through a point with the help of ultra sonic sensors .the LCD screen is used detect the object in the sensor as well as the distance at the objects detected .the system produces the buzz sound after detection with a particular range and entire system is consisting of transformers.
 as the system turned on it senses the object within its range when the object comes nearer it detects and shows the distance at which the object is found and the buzz continuous as long as the object is in range.   
 
 ## How to make The Rope Car Robot:
 
-https://www.youtube.com/watch?v=h0R1OUNKOWg
+[22]
 
 Throughout the history of robot development, most of the subjects are based on wheeled mobile robots and are moving on the floor. In this paper, a different kind of robot design, rope climbing robot, will be discussed. It is a robot that climbs along a rope and therefore can move across the space through the rope. This robot needs only a DC motor and two servo motors for the climbing operation. The advantages of the proposed robot are low energy consumption, low cost, easy to control and build. This research is focused on the mechanical design and implementation of the robot. During the development stage, this proposed robot design was tested with 2 tasks and had been used in a rope climbing competition for a robotic competition in Malaysia. The result of the competition was very encouraging and proved that the robot design is applicable. This rope climbing robot can be applied to transport goods in a factory or transport casualty in rescue operation.
 
 ##  Line sensors for cheap Robots
 
-https://www.instructables.com/id/Line-Sensors-for-Cheap-Robots/
-
+[23]
 WORKING;
 This type of robot has 4 IR sensors that can scan the path. if the right and left sensors are of the same value and the values of them are different from the middle or front  sensor the robot is on the line and the motors running forward.else the robot is out of line so the robot keeps moving till one of the side sensor value changes than it turns to the direction that the sensor value is changed.
 STEPS
@@ -96,16 +95,14 @@ STEPS
 
 ## Arduino Robot Arm:
 
-https://www.instructables.com/id/Arduino-Robot-Arm/
-
+[24]
 The entire arm will be designed from some scarp materials and servos.the arm has been built with cardboard's and the individual parts have been locked to servo motors  servo motors are serving as the joints of the robotic arm.
 servomotors are connected by arduino and connected to the PWM pin of arudino. their are eight buttons out of these four buttons are to control the four servo motors.one button is used for the clockwise rotation and the other button is used for anticlockwise of mini robot arm.
     
 
 ## How to make rope climbing robots:
 
-https://www.youtube.com/watch?v=kLzgBmsN5e8
-
+ [25]
   The rope climbing robot is one of the best alternative to reduce the workload of human beings and for the efficient working with the help of rope climbing robots its becoming more easy for human beings to transfer the objects from one place to other,from one building to other.rope robot has become very easy for the gripping purpose.it has many of its application in our day to day life 
 
 
@@ -142,7 +139,7 @@ Standard robot units conveyors include ,belt conveyers ,modular belt conveyer , 
  
 # Rope Robot 
 ![fig 5 Rope robot [5]](https://i.ytimg.com/vi/BImzhz3UmAc/maxresdefault.jpg)
- fig 5 Rope robot [5]
+ 
  It is a robot that climbs along a rope and therefore can move across the space through a rope.This robot needs only a d.c motor and two servo motor for the climbing operation .The advantage of the proposed robot are low energy consumption, low cost and easy to control build .This research is focused on the mechanical design and implementation of the robot.During development stage ,this proposed robot design was tested with two task and had been used in rope climbing completion in robotic competation in Malaysia .The result of competation was very encouraging and proved  
 
 
@@ -193,20 +190,18 @@ unlike most earlier programmable circuit boards, the arduino does not require th
 * Semi-professional 3D printed Robot grippers
     
  # D.C Geared Motor
- (https://upload.wikimedia.org/wikipedia/commons/4/4f/Kleinbahn_H0_scale_model_railway_original_DC_Motor_and_worm_gears.jpg)
-  Fig 8 D.C geared motor [8]
+ ![fig 8 D.C geared motor [8]](https://upload.wikimedia.org/wikipedia/commons/d/dc/Speedhub-schnitt.jpg)
+  [8]
  A geared D.C motor has a greater assembly attached to a the motor .The motor has great assembly attached to the motor is counted in terms of rotations of the shaft per minute and it is termed as RPM.The gear assembly helps in increasing the torque and reducing the speed. 
 # Motor 
 An electric motor is an electrical machine that converts electrical energy into mechanical energy.Most electric motors operate through the interaction between the motors magnetic field and winding currents to generate force in the form of rotation.Electric motors can be powered by D.C current sources,such as from batteries,motor vehicles or rectifiers or by A.C sources such as from batteries ,motor vehicles or rectifiers by A.C sources such as power grid, inverters or electrical motors.An electric generator is mechanically identical to an electric motors , but operates in reverse direction ,accepting mechanical energy into electrical energy.
  Electrical motors produce linear or rotatory force and can be distinguished from devices such as magnetic solenoid and loud speakers that convert electricity into motion but do not generate usable mechanical force,which are respectively referred to as actuators and transducers.
-
-fig 9 motor [9](https://upload.wikimedia.org/wikipedia/commons/f/f4/DC_Motor.jpg)
+![fig 9 motor [9]](https://upload.wikimedia.org/wikipedia/commons/f/f4/DC_Motor.jpg)
 # Servo motor
  A servo motors is a rotary actuator or linear actuator that allows for precise control of angular or linear position ,velocity and angular or linear position ,velocity and acceleration.It consist of suitable motor coupled to a sensor for position feedback.Servo motor are not a specific class of motor although the term servo motor is often used to refer to a motor suitable for use in a a closed loop control system. Servo motors are used in application such as robotics ,CNC machinery or automated manufacturing.
 
 # Servo motor(SG90):
- fig 10 servo motor(SG90) [10]
- (https://c1.staticflickr.com/1/623/32274695186_01078d8914_b.jpg)
+ ![fig 10 servo motor (SG90) [10]](https://i.vimeocdn.com/filter/overlay?src0=https%3A%2F%2Fi.vimeocdn.com%2Fvideo%2F594792282_1280x2276.jpg&src1=https%3A%2F%2Ff.vimeocdn.com%2Fimages_v6%2Fshare%2Fplay_icon_overlay.png)
  wire configuration of the servo motor(SG90)
 1. Brown: Ground wire connected to the ground of system.
 2. Red: Powers the motor typically +5V is used.
@@ -347,8 +342,7 @@ A generating rack is rack outline used to indicate tooth details and dimensions 
    The rack carries the full load of the actuator directly and so the driving pinion is usually small, so that the gear ratio reduces the torque required. This force, thus torque, may still be substantial and so it is common for their to be a reduction gear immediately before this by either a gear or worm gear reduction. Rack gears have a higher ratio, thus require a greater driving torque, than screw actuators.
 
 # ROPE AND PULLEY DRIVE
-fig15 Rope and pulley drive [15]
-dia/commons/e/e9/Four_p![chinmay](https://upload.wikimedia.org/wikipeulleys.svg)
+![fig 15 Rope and pulley drive [15]](https://upload.wikimedia.org/wikipedia/commons/e/e9/Four_pulleys.svg)
   A rope and pulley system-that is, a block and tackle is characterized by the use of a single continuous rope to transmit a tension force around one or more pulleys to lift or move a load-the rope may be a light line or a strong cable. This system is included in the list of simple machines identified by renaissance scientists.
 
 If the rope and pulley system does not dissipate or store energy, then it's mechanical advantage is the number of parts of the rope that act on the load. This can be shown as follows.
@@ -391,25 +385,33 @@ fig 17 Ultrasonic Sensors [17]
  A Breadboard is a construction base for prototyping of electronics. Originally it was literally a breadboard , a polished piece of wood user for slicing bread. Because the solderless beardboard does not require soldering, it is reusable. This makes it easy to use for creating temporary prototypes and experimenting with circuit design. For this reason, solderless breadboard are also popular with students and in technological education. Older breadboard types did not have this property. A stripboard and similar prototyping printed circuits boards, which are used to build semi-permanent soldered prototypes or one-offs, cannot easily be reused. A variety of electronic systems may be prototyped by using breadboards, from analog and digital circuits to complete central processing units(CPUs).
 
 # REFERENCES:
-* https://cdn.pixabay.com/photo/2018/07/09/07/26/drones-images-3525497_960_720.jpg
-* fig [2]https://cdn.pixabay.com/photo/2018/07/09/07/26/drones-images-3525497_960_720.jpg
-* fig [3]https://upload.wikimedia.org/wikipedia/commons/8/89/Pick_and_place_internals_of_surface_mount_machine.JPG
-* fig [4]https://upload.wikimedia.org/wikipedia/commons/3/3b/Carton_Conveyor.jpg
-* fig [5]https://i.ytimg.com/vi/BImzhz3UmAc/maxresdefault.jpg                               
-* fig [6]https://upload.wikimedia.org/wikipedia/commons/5/52/2_dc_motor.png
-* fig [7]https://c1.staticflickr.com/1/371/18816415465_76245dd9f8_b.jpg
-*fig[8]https://upload.wikimedia.org/wikipedia/commons/4/4f/Kleinbahn_H0_scale_model_railway_original_DC_Motor_and_worm_gears.jpg
-*fig[9]https://upload.wikimedia.org/wikipedia/commons/4/4f/Kleinbahn_H0_scale_model_railway_original_DC_Motor_and_worm_gears.jpg
- * fig [10]https://upload.wikimedia.org/wikipedia/commons/f/f4/DC_Motor.jpg
- * fig [11]https://c1.staticflickr.com/1/623/32274695186_01078d8914_b.jpg
- * fig [12]https://www.electrokit.com/uploads/productimage/41010/41010629.jpg
- * fig [13]https://www.electrokit.com/uploads/productimage/41010/41010629.jpg
- * fig [14]https://www.electrokit.com/uploads/productimage/41010/41010629.jpg
- * fig [15]https://5.imimg.com/data5/TG/LQ/MY-23422471/rack-pinions-500x500.jpg
- * fig [16]https://upload.wikimedia.org/wikipeulleys.svg
- * fig [17]https://upload.wikimedia.org/wikipedia/commons/d/da/Infrared_Transceiver_Circuit.jpg
- * fig [18]https://upload.wikimedia.org/wikipedia/commons/1/17/HC_SR04_Ultrasonic_sensor_1480319_20_21_HDR_Enhancer.jpg
- * fig [19]https://upload.wikimedia.org/wikipedia/commons/5/5a/Final_render_pic_on_breadboard.png
+* [1]https://cdn.pixabay.com/photo/2018/07/09/07/26/drones-images-3525497_960_720.jpg
+* [2]](https://cdn.pixabay.com/photo/2017/04/21/15/34/helicopter-2248989_960_720.png)
+* [3]https://upload.wikimedia.org/wikipedia/commons/8/89/Pick_and_place_internals_of_surface_mount_machine.JPG
+* [4]https://upload.wikimedia.org/wikipedia/commons/3/3b/Carton_Conveyor.jpg
+* [5]https://i.ytimg.com/vi/BImzhz3UmAc/maxresdefault.jpg                               
+* [6]https://upload.wikimedia.org/wikipedia/commons/5/52/2_dc_motor.png
+* [7]https://c1.staticflickr.com/1/371/18816415465_76245dd9f8_b.jpg
+*[8]https://upload.wikimedia.org/wikipedia/commons/4/4f/Kleinbahn_H0_scale_model_railway_original_DC_Motor_and_worm_gears.jpg
+
+ * [9]https://upload.wikimedia.org/wikipedia/commons/f/f4/DC_Motor.jpg
+ * [10]https://c1.staticflickr.com/1/623/32274695186_01078d8914_b.jpg
+ *[11]https://www.electrokit.com/uploads/productimage/41010/41010629.jpg
+ *[12]https://www.electrokit.com/uploads/productimage/41010/41010629.jpg
+ *[13]https://www.electrokit.com/uploads/productimage/41010/41010629.jpg
+ *[14]https://5.imimg.com/data5/TG/LQ/MY-23422471/rack-pinions-500x500.jpg
+ *[15]https://upload.wikimedia.org/wikipeulleys.svg
+ *[16]https://upload.wikimedia.org/wikipedia/commons/d/da/Infrared_Transceiver_Circuit.jpg
+ *[17]https://upload.wikimedia.org/wikipedia/commons/1/17/HC_SR04_Ultrasonic_sensor_1480319_20_21_HDR_Enhancer.jpg
+ *[18]https://upload.wikimedia.org/wikipedia/commons/5/5a/Final_render_pic_on_breadboard.png
+ *[19]https://create.arduino.cc/projecthub/AlexisTM/flyingros-19d26b?ref=tag&ref_id=drones&offset=19
+ *[20]https://www.robotshop.com/letsmakerobots/simple-robotic-hand
+ *[21]https://www.youtube.com/watch?v=uTXIlk86afI
+ *[22]https://www.youtube.com/watch?v=h0R1OUNKOWg
+ *[23]https://www.instructables.com/id/Line-Sensors-for-Cheap-Robots/
+ *[24]https://www.instructables.com/id/Arduino-Robot-Arm/
+ *[25]https://www.youtube.com/watch?v=kLzgBmsN5e8
+ *[26]
 
 https://www.nasa.gov/audience/for students/5-8/features/.../what-is-a-helicopter/58.html 
 
