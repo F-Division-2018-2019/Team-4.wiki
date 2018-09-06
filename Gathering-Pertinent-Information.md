@@ -370,9 +370,8 @@ fig 16 IR Sensors [16]
  Different applications where IR Sensor is implemented are Mobile phones, Robots, Industrial assembly, Automobiles etc.
 
  #  UITRASONIC SENSORS
-fig 17 Ultrasonic Sensors [17]
-(https://previews.123rf.com/images/kostiuchenko/kostiuchenko1504/kostiuchenko150400049/39574215-rotor-van-elektrische-motor-close-up-ge%C3%AFsoleerd-op-een-witte-achtergrond.jpg)
-![](https://upload.wikimedia.org/wikipedia/commons/1/17/HC_SR04_Ultrasonic_sensor_1480319_20_21_HDR_Enhancer.jpg)
+
+![fig 17 ultra sonic sensor [17]](https://c1.staticflickr.com/7/6194/6127156369_f86154d835_b.jpg)
  An Ultrasonic sensor is a non-contact type device that can be used to measure distance as well as velocity of an object. An Ultrasonic sensor works based on the properties of the sound waves with frequency greater than that of the human audible range.
 
  Using the time of flight of the sound wave, an Ultrasonic sensor can measure the distance of the objects (similar to SONAR). The Doppler Shift property of the sound wave is used to measure the velocity of an object.
@@ -402,7 +401,7 @@ fig 17 Ultrasonic Sensors [17]
  *[14]https://5.imimg.com/data5/TG/LQ/MY-23422471/rack-pinions-500x500.jpg
  *[15]https://upload.wikimedia.org/wikipeulleys.svg
  *[16]https://upload.wikimedia.org/wikipedia/commons/d/da/Infrared_Transceiver_Circuit.jpg
- *[17]https://upload.wikimedia.org/wikipedia/commons/1/17/HC_SR04_Ultrasonic_sensor_1480319_20_21_HDR_Enhancer.jpg
+ *[17](https://c1.staticflickr.com/7/6194/6127156369_f86154d835_b.jpg)
  *[18]https://upload.wikimedia.org/wikipedia/commons/5/5a/Final_render_pic_on_breadboard.png
  *[19]https://create.arduino.cc/projecthub/AlexisTM/flyingros-19d26b?ref=tag&ref_id=drones&offset=19
  *[20]https://www.robotshop.com/letsmakerobots/simple-robotic-hand
