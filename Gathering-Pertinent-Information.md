@@ -118,12 +118,12 @@ https://www.youtube.com/watch?v=kLzgBmsN5e8
 5. ## Conveyor
 
  # Drones
- https://cdn.pixabay.com/photo/2018/07/09/07/26/drones-images-3525497_960_720.jpg
-    Fig 1 drones [1]
+![fig 1 drones [1]](https://cdn.pixabay.com/photo/2018/07/09/07/26/drones-images-3525497_960_720.jpg)
+  Fig 1 drones [1]
 Working:The propeller converts the are in motion,the principle can be easily modeled by the  newtons third law and Bernoulli's principle  
 
  # Helicopter
-![](https://www.publicdomainpictures.net/pictures/20000/velka/police-helicopter-8712919948643Mk.jpg)
+![fig 2 helicopter [2]](https://cdn.pixabay.com/photo/2017/04/21/15/34/helicopter-2248989_960_720.png)
 Fig 2 helicopter [2]                                                                                                                Lift is usually made by wings. Wings create lift because a relationship called the Bernoulli principle. an air plane must fly fast to move enough air its over wings to provide lift. a helicopter moves over its rotor by spinning its blades.
 lift, drag, thrust and weight.
 the force needed to keep an aircraft in the air is called "lift".it is produced by air flowing over the wings. The shape of the wings is designed in such a way that the air flowing over the top surface has to travel further and it therefore travels faster than the air under the wing. this causes the pressure of the air wing to be lower at the top and so effectively the wing and therefore the aircraft-is sucked up by this lower pressure.
@@ -391,7 +391,7 @@ fig 17 Ultrasonic Sensors [17]
  A Breadboard is a construction base for prototyping of electronics. Originally it was literally a breadboard , a polished piece of wood user for slicing bread. Because the solderless beardboard does not require soldering, it is reusable. This makes it easy to use for creating temporary prototypes and experimenting with circuit design. For this reason, solderless breadboard are also popular with students and in technological education. Older breadboard types did not have this property. A stripboard and similar prototyping printed circuits boards, which are used to build semi-permanent soldered prototypes or one-offs, cannot easily be reused. A variety of electronic systems may be prototyped by using breadboards, from analog and digital circuits to complete central processing units(CPUs).
 
 # REFERENCES:
-* [1]https://cdn.pixabay.com/photo/2018/07/09/07/26/drones-images-3525497_960_720.jpg
+* https://cdn.pixabay.com/photo/2018/07/09/07/26/drones-images-3525497_960_720.jpg
 * fig [2]https://cdn.pixabay.com/photo/2018/07/09/07/26/drones-images-3525497_960_720.jpg
 * fig [3]https://upload.wikimedia.org/wikipedia/commons/8/89/Pick_and_place_internals_of_surface_mount_machine.JPG
 * fig [4]https://upload.wikimedia.org/wikipedia/commons/3/3b/Carton_Conveyor.jpg
