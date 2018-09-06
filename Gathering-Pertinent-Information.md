@@ -118,7 +118,7 @@ https://www.youtube.com/watch?v=kLzgBmsN5e8
 5. ## Conveyor
 
  # Drones
- ![fig 1](https://cdn.pixabay.com/photo/2018/07/09/07/26/drones-images-3525497_960_720.jpg)
+ https://cdn.pixabay.com/photo/2018/07/09/07/26/drones-images-3525497_960_720.jpg
     Fig 1 drones [1]
 Working:The propeller converts the are in motion,the principle can be easily modeled by the  newtons third law and Bernoulli's principle  
 
@@ -391,7 +391,7 @@ fig 17 Ultrasonic Sensors [17]
  A Breadboard is a construction base for prototyping of electronics. Originally it was literally a breadboard , a polished piece of wood user for slicing bread. Because the solderless beardboard does not require soldering, it is reusable. This makes it easy to use for creating temporary prototypes and experimenting with circuit design. For this reason, solderless breadboard are also popular with students and in technological education. Older breadboard types did not have this property. A stripboard and similar prototyping printed circuits boards, which are used to build semi-permanent soldered prototypes or one-offs, cannot easily be reused. A variety of electronic systems may be prototyped by using breadboards, from analog and digital circuits to complete central processing units(CPUs).
 
 # REFERENCES:
-* fig [1]https://cdn.pixabay.com/photo/2018/07/09/07/26/drones-images-3525497_960_720.jpg
+* [1]https://cdn.pixabay.com/photo/2018/07/09/07/26/drones-images-3525497_960_720.jpg
 * fig [2]https://cdn.pixabay.com/photo/2018/07/09/07/26/drones-images-3525497_960_720.jpg
 * fig [3]https://upload.wikimedia.org/wikipedia/commons/8/89/Pick_and_place_internals_of_surface_mount_machine.JPG
 * fig [4]https://upload.wikimedia.org/wikipedia/commons/3/3b/Carton_Conveyor.jpg
