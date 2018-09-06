@@ -1,7 +1,9 @@
 # Introduction
 
 Since from early years transportation of good and several things are done by means of muscular power or by means of animals. But for every transportation process human beings were necessary to do all tasks. As years passed on,human technologies started developing,productivity increased,industries started moving from present state of automation to robotization. This represents a smart approach of real time inspection and selection of objects in continuous flow.
-![Men Pulling Cart](https://cdn.pixabay.com/photo/2012/04/18/18/43/men-37538_960_720.png)
+![](https://cdn.pixabay.com/photo/2012/04/18/18/43/men-37538_960_720.png)
+Fig [Men Pulling Cart]
+
 Cargo robot is one of most efficient machine mainly invented for saving manpower,these robot can defined as programmable,self controlled device which contains electronic,electrical or mechanical units. Robot is an integral part in automating the flexible manufacturing system.Cargo machines have become the solution of future such as cost label wages and customers demand .This help to increase productivity, accuracy and speed. Robot and automation is employed in order to replace human to perform those tasks that are routine,dangerous,complex and in hazardous area. The most apparent reasons that are associated in installing of robotic systems in industry are saving of manpower,improved quality and efficiency, increased consistency and flexibility.
 The greatest demand in day to day life has increased for robotic machines ,due to this engineers responsibilities has increased in fulfilling the demands of client . As engineers are trying for something new discoveries ,improving the discovered,by creating new designs and improving the efficiency of machines.
 
@@ -28,8 +30,7 @@ To achieve the autonomous flight, the most crucial part is the localisation syst
 
 https://www.robotshop.com/letsmakerobots/simple-robotic-hand
 
-long winter evenings I decided to build something to play with. I started from a scratch and this is the result. It is the regular copy/paste appearance robotic hand. It is possible to buy several models from Lynxmotion. But you would miss the discoverers' adrenaline way.
- 
+
 Basic movements:
 •	Servo0 - Base rotation 180° degrees
 •	During Servo1 - Arm up/down 90° degrees - but using angular mechanism to utilise 180° servo movement
@@ -67,7 +68,7 @@ When the hand is in horizontal position, the force required to move it up is at 
 
 https://www.youtube.com/watch?v=uTXIlk86afI
  
-ultra sonic object is a very effective system where it is used in a various industries where their are conveyor belts and the objects are taken from one end to other. this system is used to count the objects passing through a point with the help of ultra sonic sensors .the LCD screen is used detect the object in the sensor as well as the distance at the objects detected .the system produces the buzz sound after detection with a particular range and entire system is consisting of transformers.
+Ultra sonic object is a very effective system where it is used in a various industries where their are conveyor belts and the objects are taken from one end to other. this system is used to count the objects passing through a point with the help of ultra sonic sensors .the LCD screen is used detect the object in the sensor as well as the distance at the objects detected .the system produces the buzz sound after detection with a particular range and entire system is consisting of transformers.
 as the system turned on it senses the object within its range when the object comes nearer it detects and shows the distance at which the object is found and the buzz continuous as long as the object is in range.   
 
 ## How to make The Rope Car Robot:
@@ -81,7 +82,7 @@ Throughout the history of robot development, most of the subjects are based on w
 https://www.instructables.com/id/Line-Sensors-for-Cheap-Robots/
 
 WORKING;
-this type of robot has 4 IR sensors that can scan the path. if the right and left sensors are of the same value and the values of them are different from the middle or front  sensor the robot is on the line and the motors running forward.else the robot is out of line so the robot keeps moving till one of the side sensor value changes than it turns to the direction that the sensor value is changed.
+This type of robot has 4 IR sensors that can scan the path. if the right and left sensors are of the same value and the values of them are different from the middle or front  sensor the robot is on the line and the motors running forward.else the robot is out of line so the robot keeps moving till one of the side sensor value changes than it turns to the direction that the sensor value is changed.
 STEPS
 * making the circuit boards 
 * soldering components
@@ -97,7 +98,7 @@ STEPS
 
 https://www.instructables.com/id/Arduino-Robot-Arm/
 
-the entire arm will be designed from some scarp materials and servos.the arm has been built with cardboard's and the individual parts have been locked to servo motors  servo motors are serving as the joints of the robotic arm.
+The entire arm will be designed from some scarp materials and servos.the arm has been built with cardboard's and the individual parts have been locked to servo motors  servo motors are serving as the joints of the robotic arm.
 servomotors are connected by arduino and connected to the PWM pin of arudino. their are eight buttons out of these four buttons are to control the four servo motors.one button is used for the clockwise rotation and the other button is used for anticlockwise of mini robot arm.
     
 
@@ -105,29 +106,25 @@ servomotors are connected by arduino and connected to the PWM pin of arudino. th
 
 https://www.youtube.com/watch?v=kLzgBmsN5e8
 
-  the rope climbing robot is one of the best alternative to reduce the workload of human beings and for the efficient working with the help of rope climbing robots its becoming more easy for human beings to transfer the objects from one place to other,from one building to other.rope robot has become very easy for the gripping purpose.it has many of its application in our day to day life 
+  The rope climbing robot is one of the best alternative to reduce the workload of human beings and for the efficient working with the help of rope climbing robots its becoming more easy for human beings to transfer the objects from one place to other,from one building to other.rope robot has become very easy for the gripping purpose.it has many of its application in our day to day life 
 
 
 # Available Solution:
 
-## Drones:
-
-## Helicopters:
-
-## Pick and Place Robots:
-
-## Rope Robots:
-
-## Conveyor:
+1. ## Drones
+2. ## Helicopters
+3. ## Pick and Place Robots
+4. ## Rope Robots
+5. ## Conveyor
 
  # Drones
  ![fig 1](https://cdn.pixabay.com/photo/2018/07/09/07/26/drones-images-3525497_960_720.jpg)
     [fig 1] 
-working:the propeller converts the are in motion,the principle can be easily modeled by the  newtons third law and Bernoulli's principle  
+Working:The propeller converts the are in motion,the principle can be easily modeled by the  newtons third law and Bernoulli's principle  
 
  # Helicopter
 ![](https://www.publicdomainpictures.net/pictures/20000/velka/police-helicopter-8712919948643Mk.jpg)
-[fig 2]                                                                                                                 lift is usually made by wings. Wings create lift because a relationship called the Bernoulli principle. an air plane must fly fast to move enough air its over wings to provide lift. a helicopter moves over its rotor by spinning its blades.
+[fig 2]                                                                                                                 Lift is usually made by wings. Wings create lift because a relationship called the Bernoulli principle. an air plane must fly fast to move enough air its over wings to provide lift. a helicopter moves over its rotor by spinning its blades.
 lift, drag, thrust and weight.
 the force needed to keep an aircraft in the air is called "lift".it is produced by air flowing over the wings. The shape of the wings is designed in such a way that the air flowing over the top surface has to travel further and it therefore travels faster than the air under the wing. this causes the pressure of the air wing to be lower at the top and so effectively the wing and therefore the aircraft-is sucked up by this lower pressure.
    
