@@ -11,7 +11,7 @@ The greatest demand in day to day life has increased for robotic machines ,due t
 
 ## FlyingROS:
 
- [19]https://create.arduino.cc/projecthub/AlexisTM/flyingros-19d26b?ref=tag&ref_id=drones&offset=19
+ [19]
 
 1.ABOUT THIS PROJECT
 Flyingros is built as a part of a collaborative project between UCL/Civil and Environmental Engineering department and MIT (Boston) which intends to demonstrate the feasibility of automated construction of buildings using multi-rotors.
