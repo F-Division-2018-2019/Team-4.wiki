@@ -50,10 +50,10 @@ Priority among various objectives is set through a technique called Pair-wise Co
 
 
 Ranking the objectives in the order of decreasing value of importance and the list is 
-1.Safety
-2.Portable
-3.Affordable
-4.Speed
+1. Safety
+2. Portable
+3. Affordable
+4. Speed
 
 ## Version 1.1
    Design a device that ships cargo from one building to another.the device should be portable,posses all features,cost efficient and it should work as fast as possible.
