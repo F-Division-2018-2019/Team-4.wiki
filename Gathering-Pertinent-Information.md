@@ -141,7 +141,7 @@ the force needed to keep an aircraft in the air is called "lift".it is produced 
 Standard robot units conveyors include ,belt conveyers ,modular belt conveyer , timing belt conveyor .Other conveyer built by robot units are curved modular conveyer ,chain conveyer ,  pallet conveyer. 
  
 # Rope Robot 
-
+![fig 5 Rope robot [5]](https://i.ytimg.com/vi/BImzhz3UmAc/maxresdefault.jpg)
  fig 5 Rope robot [5]
  It is a robot that climbs along a rope and therefore can move across the space through a rope.This robot needs only a d.c motor and two servo motor for the climbing operation .The advantage of the proposed robot are low energy consumption, low cost and easy to control build .This research is focused on the mechanical design and implementation of the robot.During development stage ,this proposed robot design was tested with two task and had been used in rope climbing completion in robotic competation in Malaysia .The result of competation was very encouraging and proved  
 
@@ -395,7 +395,7 @@ fig 17 Ultrasonic Sensors [17]
 * fig [2]https://cdn.pixabay.com/photo/2018/07/09/07/26/drones-images-3525497_960_720.jpg
 * fig [3]https://upload.wikimedia.org/wikipedia/commons/8/89/Pick_and_place_internals_of_surface_mount_machine.JPG
 * fig [4]https://upload.wikimedia.org/wikipedia/commons/3/3b/Carton_Conveyor.jpg
-* fig [5]https://media.defense.gov/2011/Jun/10/2000248015/780/780/0/110610-F-NQ307-017.JPG!                               
+* fig [5]https://i.ytimg.com/vi/BImzhz3UmAc/maxresdefault.jpg                               
 * fig [6]https://upload.wikimedia.org/wikipedia/commons/5/52/2_dc_motor.png
 * fig [7]https://c1.staticflickr.com/1/371/18816415465_76245dd9f8_b.jpg
 *fig[8]https://upload.wikimedia.org/wikipedia/commons/4/4f/Kleinbahn_H0_scale_model_railway_original_DC_Motor_and_worm_gears.jpg
