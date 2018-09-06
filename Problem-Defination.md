@@ -68,7 +68,7 @@ Ranking the objectives in the order of decreasing value of importance and the li
 6. The maximum height that the device can reach is 5 feet.
 
 ## Version 1.2
- Design a device for the shifting of carton cargo from one building to other.the machine should be user friendly,safe to use,have more working efficiency with the sensibility of cargo.the overall dimension of the machine should not exceed 9*5*12 inches,dimension of the cargo is 10*10 cm and it could cost less than Rs.4000 and able to lift the minimum weight of 200 gm
+ Design a device for the shifting of carton cargo from one building to other.the machine should be user friendly,safe to use,have more working efficiency with the sensibility of cargo.the overall dimension of the machine should not exceed 9 * 5 * 12 inches,dimension of the cargo is 10*10 cm and it could cost less than Rs.4000 and able to lift the minimum weight of 200 gm
 
 ## Identify functions
 1. The device must be automatic.
@@ -77,7 +77,7 @@ Ranking the objectives in the order of decreasing value of importance and the li
 
 
 ## Revised Problem Definition:
-  Design a device for the lifting of cargo which is placed at different floors using sensors automatically.overall dimension the the device is 9*5*12 inches,device must be affordable,less energy consuming,user friendly ,portable,affordable easily handled.the device should lift the minimum weight of 200 gm which is kept at different floors and should indicate the process of completion.the budget of the machine should not exceed Rs.40000 and should reach the maximum height of 5 feet. 
+  Design a device for the lifting of cargo which is placed at different floors using sensors automatically.overall dimension the the device is 9 * 5 * 12 inches,device must be affordable,less energy consuming,user friendly ,portable,affordable easily handled.the device should lift the minimum weight of 200 gm which is kept at different floors and should indicate the process of completion.the budget of the machine should not exceed Rs.4000 and should reach the maximum height of 5 feet. 
 
 
 
