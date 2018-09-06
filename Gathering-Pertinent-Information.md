@@ -184,7 +184,7 @@ unlike most earlier programmable circuit boards, the arduino does not require th
   However ,when it is necessary to pick up delicate objects with strength and precision, three fingers grippers are the solution. Besides they adopt even better to non-flat surfaces with articulated fingers.Some examples are Robotiq for UR, Kinova and Robo Cylinder from IAI.
  
 * Robot grippers with flexible fingers 
-(https://upload.wikimedia.org/wikipedia/commons/4/4f/Kleinbahn_H0_scale_model_railway_original_DC_Motor_and_worm_gears.jpg)
+[26]
 * Big robot grippers for palletizing 
 
 * Semi-professional 3D printed Robot grippers
@@ -411,7 +411,7 @@ fig 17 Ultrasonic Sensors [17]
  *[23]https://www.instructables.com/id/Line-Sensors-for-Cheap-Robots/
  *[24]https://www.instructables.com/id/Arduino-Robot-Arm/
  *[25]https://www.youtube.com/watch?v=kLzgBmsN5e8
- *[26]
+ *[26](https://upload.wikimedia.org/wikipedia/commons/4/4f/Kleinbahn_H0_scale_model_railway_original_DC_Motor_and_worm_gears.jpg)
 
 https://www.nasa.gov/audience/for students/5-8/features/.../what-is-a-helicopter/58.html 
 
