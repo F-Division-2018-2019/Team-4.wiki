@@ -117,29 +117,40 @@ servomotors are connected by arduino and connected to the PWM pin of arudino. th
  # Drones
 ![fig 1 drones [1]](https://cdn.pixabay.com/photo/2018/07/09/07/26/drones-images-3525497_960_720.jpg)
   Fig 2.1 drones [1]
+
+
 Working:The propeller converts the are in motion,the principle can be easily modeled by the  newtons third law and Bernoulli's principle  
 
  # Helicopter
 ![fig 2 helicopter [2]](https://cdn.pixabay.com/photo/2017/04/21/15/34/helicopter-2248989_960_720.png)
-Fig 2.2 helicopter [2]                                                                                                                Lift is usually made by wings. Wings create lift because a relationship called the Bernoulli principle. an air plane must fly fast to move enough air its over wings to provide lift. a helicopter moves over its rotor by spinning its blades.
+Fig 2.2 helicopter [2]                                                                                                                
+
+
+Lift is usually made by wings. Wings create lift because a relationship called the Bernoulli principle. an air plane must fly fast to move enough air its over wings to provide lift. a helicopter moves over its rotor by spinning its blades.
 lift, drag, thrust and weight.
 the force needed to keep an aircraft in the air is called "lift".it is produced by air flowing over the wings. The shape of the wings is designed in such a way that the air flowing over the top surface has to travel further and it therefore travels faster than the air under the wing.2. this causes the pressure of the air wing to be lower at the top and so effectively the wing and therefore the aircraft-is sucked up by this lower pressure.
    
 # Pick and place robot
 ![](https://upload.wikimedia.org/wikipedia/commons/8/89/Pick_and_place_internals_of_surface_mount_machine.JPG)
   Fig 2.3 pick and place robot[3]
- Robotic pick and automation speeds up the process of picking parts up and placing them in new location ,increasing production rate. With many end of arm tooling option available, pick and place robot can be customized to fit specific production requirements. Moving large , small ,heavy or hard to handle products can be an easy task to automate in the factory line . Consistency is also a benefit of using a pic and place system The robot can be easily programmed and tooled 
+ 
+
+Robotic pick and automation speeds up the process of picking parts up and placing them in new location ,increasing production rate. With many end of arm tooling option available, pick and place robot can be customized to fit specific production requirements. Moving large , small ,heavy or hard to handle products can be an easy task to automate in the factory line . Consistency is also a benefit of using a pic and place system The robot can be easily programmed and tooled 
  to provide multiple application if required . An increase in output with a pick and place robot offer long term savings to companies, with advancement in technology and affordability of robots, more pick and place robotic cells are being installed for automation application.
 
 # Conveyer
 ![](https://upload.wikimedia.org/wikipedia/commons/3/3b/Carton_Conveyor.jpg)
  fig 2.4 Conveyer [4]
+
+
  Robot units builds custom made conveyers to your exact specification. We offer a standard range of belt conveyer which cover about 80% customer needs because we keep all components to build those conveyer in house we are able to deliver custom built belt conveyers within 7 days . Our standard components allow  us to build customer specified units from 40mm wide to 1200mm wide with a length of 6m .
 Standard robot units conveyors include ,belt conveyers ,modular belt conveyer , timing belt conveyor .Other conveyer built by robot units are curved modular conveyer ,chain conveyer ,  pallet conveyer. 
  
 # Rope Robot 
 ![fig 5 Rope robot [5]](https://i.ytimg.com/vi/BImzhz3UmAc/maxresdefault.jpg)
  Fig 2.5 Rope Robot
+
+
  It is a robot that climbs along a rope and therefore can move across the space through a rope.This robot needs only a d.c motor and two servo motor for the climbing operation .The advantage of the proposed robot are low energy consumption, low cost and easy to control build .This research is focused on the mechanical design and implementation of the robot.During development stage ,this proposed robot design was tested with two task and had been used in rope climbing completion in robotic competation in Malaysia .The result of competation was very encouraging and proved  
 
 
@@ -153,7 +164,9 @@ Standard robot units conveyors include ,belt conveyers ,modular belt conveyer , 
 ![](https://upload.wikimedia.org/wikipedia/commons/5/52/2_dc_motor.png)
  
  fig 3.1 Arduino Uno [6]
- Arduino is a widely used open source micro controller board based on micro chip,ATmega328P micro controller and developed  
+ 
+
+Arduino is a widely used open source micro controller board based on micro chip,ATmega328P micro controller and developed  
 by Arduino.cc..The board is equipped with sets of digital and analog input / output (I/O)[ins that may be interfaced to various expansion boards(shields)and other circuits .The board features 14 digital pins and 6 analog pins.It is programmable with the arduino IDE(Integrated Development Environment)via a type  B USB cable.It can be powered by a USB cable or by an external 9 volt battery,though it accepts voltages between 7 and 20 volts.It is also similar to the arduino nano and Leonardo.
  Uses of arduino  uno for engineering students has a great benefit in creating their own projects and working model. Arduino board was designed in the Interaction Design Institute Intended  for students without a background in electronics and programming concept. Arduino board is an open source platform used to make electronics projects.It consists of both micro controller and part of the software or Integrated Development Environment(IDE) that runs on your P.C ,used to write and upload computer code to the physical board.The platform of an arduino has become very famous with designer or students just starting out with electronics ,and for excellent cause .
 # Types of arduino boards 
@@ -173,7 +186,9 @@ unlike most earlier programmable circuit boards, the arduino does not require th
 # Robot grippers
  ![chinmay](https://c1.staticflickr.com/1/371/18816415465_76245dd9f8_b.jpg)
  fig 3.2 Robot grippers [7]
- Robot grippers is used in engineering  for automating a process. Gripper is not cheap, that it will effectively work and its specific programming and adaptation is resource consuming .
+ 
+
+Robot grippers is used in engineering  for automating a process. Gripper is not cheap, that it will effectively work and its specific programming and adaptation is resource consuming .
  # Types of robot gripper
  * Robot grippers with 2 fingers
   These are the simplest robot gripper , suitable for many industrial products and easy to manufacture. Within this group ,different alternatives can be found with opening control, pressure, control, distance control in opening and closing, picking up pieces by inserting the two fingers inside a hole. They can also have pneumatic or electric actuation.
@@ -194,11 +209,13 @@ unlike most earlier programmable circuit boards, the arduino does not require th
   Fig 3.3 D C Geared motor [8]
  A geared D.C motor has a greater assembly attached to a the motor .The motor has great assembly attached to the motor is counted in terms of rotations of the shaft per minute and it is termed as RPM.The gear assembly helps in increasing the torque and reducing the speed. 
 # Motor 
+
 An electric motor is an electrical machine that converts electrical energy into mechanical energy.Most electric motors operate through the interaction between the motors magnetic field and winding currents to generate force in the form of rotation.Electric motors can be powered by D.C current sources,such as from batteries,motor vehicles or rectifiers or by A.C sources such as from batteries ,motor vehicles or rectifiers by A.C sources such as power grid, inverters or electrical motors.An electric generator is mechanically identical to an electric motors , but operates in reverse direction ,accepting mechanical energy into electrical energy.
  Electrical motors produce linear or rotatory force and can be distinguished from devices such as magnetic solenoid and loud speakers that convert electricity into motion but do not generate usable mechanical force,which are respectively referred to as actuators and transducers.
 ![fig 9 motor [9]](https://upload.wikimedia.org/wikipedia/commons/f/f4/DC_Motor.jpg)
 # Servo motor
- A servo motors is a rotary actuator or linear actuator that allows for precise control of angular or linear position ,velocity and angular or linear position ,velocity and acceleration.It consist of suitable motor coupled to a sensor for position feedback.Servo motor are not a specific class of motor although the term servo motor is often used to refer to a motor suitable for use in a a closed loop control system. Servo motors are used in application such as robotics ,CNC machinery or automated manufacturing.
+ 
+A servo motors is a rotary actuator or linear actuator that allows for precise control of angular or linear position ,velocity and angular or linear position ,velocity and acceleration.It consist of suitable motor coupled to a sensor for position feedback.Servo motor are not a specific class of motor although the term servo motor is often used to refer to a motor suitable for use in a a closed loop control system. Servo motors are used in application such as robotics ,CNC machinery or automated manufacturing.
 
 # Servo motor(SG90):
  ![](https://i.vimeocdn.com/filter/overlay?src0=https%3A%2F%2Fi.vimeocdn.com%2Fvideo%2F594792282_1280x2276.jpg&src1=https%3A%2F%2Ff.vimeocdn.com%2Fimages_v6%2Fshare%2Fplay_icon_overlay.png)
@@ -281,12 +298,14 @@ wire configuration of the servo motor(SG90)
 
 
  # Bipolar motors: 
+
 Bipolar motors have a single winding per phase. The current in a windings needs to be reversed in order to reverse a magnetic poles, so the driving circuit must be more complicated, typically with H-Bridge arrangement(however there are several off the shelf driver chips available to make this a simple affairs). There are two leads per phase, none are common.
 
 # NEMA17: 
 Fig 3.6 Nema17 [12]
 ![](https://ae01.alicdn.com/kf/HTB1YWRJIXXXXXa_XpXXq6xXFXXXx/9deg-Nema-17-Bipolar-Stepper-Motor-0-9A-36Ncm-51oz-in-17HM15-0904S.jpg_640x640.jpg)
- It is 4.2 kgcm stepper motor for a high torque applications.
+ 
+It is 4.2 kgcm stepper motor for a high torque applications.
 
  FEATURES:
 
@@ -320,7 +339,9 @@ Fig 3.6 Nema17 [12]
 # TWO CHANNEL RELAY BOARD
 fig 3.7 Two channel relay board [13]
 ![](https://potentiallabs.com/cart/image/cache/2-ch-relay-module-1-800x800.jpg)
- Relay breakout board helps to switch AC devices. It has two channels that it can switch. It is compatible with Arduino, AVR,PIC and other microcontrollers. For example the relay operates on 12V DC, hence you need to connect a 12V input to drive it.
+ 
+
+Relay breakout board helps to switch AC devices. It has two channels that it can switch. It is compatible with Arduino, AVR,PIC and other microcontrollers. For example the relay operates on 12V DC, hence you need to connect a 12V input to drive it.
 
   RELAY SPECIFICATIONS:-
  * Relay terminals are accessible with screw terminals.
@@ -329,7 +350,9 @@ fig 3.7 Two channel relay board [13]
 # RACK AND PINION
  fig.3.8 Rack and pinon [14]
 ![](https://5.imimg.com/data5/TG/LQ/MY-23422471/rack-pinions-500x500.jpg)
-  A rack and pinion is type of linear actuator that comprises a pair of gears which convert rotational motion into linear motion. A circular gear called "the pinion" engages teeth on a linear "gear" bar called "the rack", rotational motion applied with the pinion causes the rack to move relative to the pinion, there by translating the rotational motion of the pinion into linear motion.
+  
+
+A rack and pinion is type of linear actuator that comprises a pair of gears which convert rotational motion into linear motion. A circular gear called "the pinion" engages teeth on a linear "gear" bar called "the rack", rotational motion applied with the pinion causes the rack to move relative to the pinion, there by translating the rotational motion of the pinion into linear motion.
 
 For example, in a rack railway, the rotation of a pinion mounted on a locomotive or a railcar engages a rack between the rails and forces a train up a steep slope.
 
@@ -346,6 +369,8 @@ A generating rack is rack outline used to indicate tooth details and dimensions 
 # ROPE AND PULLEY DRIVE
 ![](https://upload.wikimedia.org/wikipedia/commons/e/e9/Four_pulleys.svg)
   fig.3.9 Rope and pulley drive [15]
+
+
 A rope and pulley system-that is, a block and tackle is characterized by the use of a single continuous rope to transmit a tension force around one or more pulleys to lift or move a load-the rope may be a light line or a strong cable. This system is included in the list of simple machines identified by renaissance scientists.
 
 If the rope and pulley system does not dissipate or store energy, then it's mechanical advantage is the number of parts of the rope that act on the load. This can be shown as follows.
@@ -364,7 +389,9 @@ If the rope and pulley system does not dissipate or store energy, then it's mech
 #  IR SENSORS
 Fig.3.10 IR Sensors [16]
 ![chinmay](https://upload.wikimedia.org/wikipedia/commons/d/da/Infrared_Transceiver_Circuit.jpg)
- IR sensors or infrared sensors are light based sensor that are used in various applications like proximity and object detection. IR Sensors are used as proximity sensors in almost all mobile phones.
+ 
+
+IR sensors or infrared sensors are light based sensor that are used in various applications like proximity and object detection. IR Sensors are used as proximity sensors in almost all mobile phones.
 
  There are two types of infrared or IR Sensors: Trans-missive type and reflective type. In  Transmissive type IR Sensor, the IR Transmitter(usually an IR LED) and the IR Detector(usually a photo diode) are positioned facing each other so that when an object passes between them, the sensor detects the object.
 
@@ -386,7 +413,9 @@ An Ultrasonic sensor is a non-contact type device that can be used to measure di
 # BREADBOARD
  Fig.3.12 Breadboard [18]
 ![chinmay](https://upload.wikimedia.org/wikipedia/commons/5/5a/Final_render_pic_on_breadboard.png)
- A Breadboard is a construction base for prototyping of electronics. Originally it was literally a breadboard , a polished piece of wood user for slicing bread. Because the solderless beardboard does not require soldering, it is reusable. This makes it easy to use for creating temporary prototypes and experimenting with circuit design. For this reason, solderless breadboard are also popular with students and in technological education. Older breadboard types did not have this property. A stripboard and similar prototyping printed circuits boards, which are used to build semi-permanent soldered prototypes or one-offs, cannot easily be reused. A variety of electronic systems may be prototyped by using breadboards, from analog and digital circuits to complete central processing units(CPUs).
+ 
+
+A Breadboard is a construction base for prototyping of electronics. Originally it was literally a breadboard , a polished piece of wood user for slicing bread. Because the solderless beardboard does not require soldering, it is reusable. This makes it easy to use for creating temporary prototypes and experimenting with circuit design. For this reason, solderless breadboard are also popular with students and in technological education. Older breadboard types did not have this property. A stripboard and similar prototyping printed circuits boards, which are used to build semi-permanent soldered prototypes or one-offs, cannot easily be reused. A variety of electronic systems may be prototyped by using breadboards, from analog and digital circuits to complete central processing units(CPUs).
 
 # REFERENCES:
 * [1]https://cdn.pixabay.com/photo/2018/07/09/07/26/drones-images-3525497_960_720.jpg
