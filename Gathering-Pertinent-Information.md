@@ -403,16 +403,20 @@ fig 16 IR Sensors [16]
  *[16]https://upload.wikimedia.org/wikipedia/commons/d/da/Infrared_Transceiver_Circuit.jpg
  *[17](https://c1.staticflickr.com/7/6194/6127156369_f86154d835_b.jpg)
  *[18]https://upload.wikimedia.org/wikipedia/commons/5/5a/Final_render_pic_on_breadboard.png
- *[19] Alexis Paques (17 Nov 2016) FlyingROS Retrieved from
+ *[19] Alexis Paques.(Nov 17,2016). FlyingROS. Retrieved from
   https://create.arduino.cc/projecthub/AlexisTM/flyingros-19d26b?ref=tag&ref_id=drones&offset=19
- *[20] Knightrider (Feb 15,2011) Simple Robotic Hand Retrived from
+ *[20] Knightrider. (Feb 15,2011). Simple Robotic Hand. Retrieved from
   https://www.robotshop.com/letsmakerobots/simple-robotic-hand
- *[21] Nevon Projects (Aug 9,2015) Ultrasonic Object Detection Project Retrived from 
+ *[21] Nevon Projects. (Aug 9,2015). Ultrasonic Object Detection Project. Retrieved from 
   https://www.youtube.com/watch?v=uTXIlk86afI
- *[22] Avishkaar Box (Oct 6,2017  https://www.youtube.com/watch?v=h0R1OUNKOWg
- *[23]https://www.instructables.com/id/Line-Sensors-for-Cheap-Robots/
- *[24]https://www.instructables.com/id/Arduino-Robot-Arm/
- *[25]https://www.youtube.com/watch?v=kLzgBmsN5e8
+ *[22] Avishkaar Box. (Oct 6,2017). How to make The Rope Car robot. Retrieved from 
+  https://www.youtube.com/watch?v=h0R1OUNKOWg
+ *[23] Jayweeks. (Sept 2,2018). Line Sensors for cheap Robots. Retrieved from 
+  https://www.instructables.com/id/Line-Sensors-for-Cheap-Robots/
+ *[24] yhtomitsy.(sept 2,2018).ARDUINO ROBOT ARM. Retrieved from
+  https://www.instructables.com/id/Arduino-Robot-Arm/
+ *[25] Heart Friends.(Jul 21,2017).How to make rope climbing robot.
+  https://www.youtube.com/watch?v=kLzgBmsN5e8
  *[26](https://upload.wikimedia.org/wikipedia/commons/4/4f/Kleinbahn_H0_scale_model_railway_original_DC_Motor_and_worm_gears.jpg)
 
 https://www.nasa.gov/audience/for students/5-8/features/.../what-is-a-helicopter/58.html 
