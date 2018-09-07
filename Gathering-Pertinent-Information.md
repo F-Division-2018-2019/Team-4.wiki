@@ -456,12 +456,8 @@ A Breadboard is a construction base for prototyping of electronics. Originally i
 *   https://www.instructables.com/id/Arduino-Robot-Arm/
 * [25] Heart Friends.(Jul 21,2017).How to make rope climbing robot.
 *   https://www.youtube.com/watch?v=kLzgBmsN5e8
-* [26](https://upload.wikimedia.org/wikipedia/commons/4/4f/Kleinbahn_H0_scale_model_railway_original_DC_Motor_and_worm_gears.jpg)
+[26](https://upload.wikimedia.org/wikipedia/commons/4/4f/Kleinbahn_H0_scale_model_railway_original_DC_Motor_and_worm_gears.jpg)
 * [27] https://cdn.pixabay.com/photo/2012/04/18/18/43/men-37538_960_720.png
-* https://www.nasa.gov/audience/for students/5-8/features/.../what-is-a-helicopter/58.html 
-
-* [info graphics] how do drones work?- UAV COACH
-* Https://uavcoach.com/infograpics-drones-work/
 
 
 
