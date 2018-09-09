@@ -77,7 +77,7 @@ Ranking the objectives in the order of decreasing value of importance and the li
 
 
 ## Revised Problem Definition:
-  Design a device for the lifting of cargo which is placed at different floors using sensors automatically.overall dimension the device is 9 * 5 * 12 inches, device must be affordable, less energy consuming, user friendly , portable, affordable easily handled.The device should lift the minimum weight of 200 gm which is kept at different floors and should indicate the process of completion.The budget of the machine should not exceed Rs.4000 and should reach the maximum height of 5 feet. 
+  Design a device for the lifting of cargo which is placed at different floors using sensors automatically. Overall dimension the device is 9 * 5 * 12 inches, device must be affordable, less energy consuming, user friendly , portable, easily handle-able. The device should lift the minimum weight of 200 gm which is kept at different floors and should indicate the process of completion.The budget of the machine should not exceed Rs.4000 and should reach the maximum height of 5 feet. 
 
 
 
