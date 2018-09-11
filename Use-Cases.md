@@ -40,8 +40,31 @@
 |Collect the cargo|
 
 
-
-
-
-
+Usecase|Subfunction List
+-------|----------------
+|User interface and sensing cargo  |  input power supply |
+|  |  starts/power on|
+|  |    place cargo  |
+|  |detect cargo |
+|  | display |
+|  Moving up or down  | input pick up the floor  |
+|  | read it  |
+|  | move up or down |
+|  | detect cargo  |
+|  |display  |
+|  moving from one building to other | hold the cargo |
+|  | shift it to other building |
+| Holding/Grabing/Dropping the cargo |  read it |
+|   |grab the cargo |
+|  | display   |
+|   |hold it |
+|  | drop the cargo  |
+|  | display  | 
+                     
+# Task 2.4
+list of inputs, outputs of the system 
+ INPUTS | OUTPUTS
+_ _ _ _ _|_ _ _ _ |
+|Power supply|power supply indication\
+|ON/OFF|
 
