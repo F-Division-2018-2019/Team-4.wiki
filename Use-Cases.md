@@ -22,26 +22,23 @@
 ||Detect Cargo|
 ||Display|
 
-## 3.Grabbing/Picking/Holding:
-|User|Machine|
-|----|-------|
-|Input Destination floor of another building|Read it|
-||Grab the cargo|
-||Display|
-||Hold it|
-
-## 4.Moving from one building to another:
+## 3.Moving from one building to another:
 |User|Machine|
 |----|-------|
 ||Hold the Cargo|
 ||Shift it to another building|
 
-## 5.Dropping the Cargo:
+## 4.Holding/grabing/dropping the Cargo:
 |User|Machine|
 |----|-------|
-||Drop the Cargo|
+||Read it|
+||Grab the cargo|
 ||Display|
-|Collect the Cargo||
+||Hold it|
+||Drop the cargo|
+||Display|
+|Collect the cargo|
+
 
 
 
