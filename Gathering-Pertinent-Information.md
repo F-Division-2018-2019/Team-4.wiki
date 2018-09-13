@@ -218,7 +218,8 @@ An electric motor is an electrical machine that converts electrical energy into 
 A servo motors is a rotary actuator or linear actuator that allows for precise control of angular or linear position ,velocity and angular or linear position ,velocity and acceleration.It consist of suitable motor coupled to a sensor for position feedback.Servo motor are not a specific class of motor although the term servo motor is often used to refer to a motor suitable for use in a a closed loop control system. Servo motors are used in application such as robotics ,CNC machinery or automated manufacturing.
 
 # Servo motor(SG90):
- ![](https://i.vimeocdn.com/filter/overlay?src0=https%3A%2F%2Fi.vimeocdn.com%2Fvideo%2F594792282_1280x2276.jpg&src1=https%3A%2F%2Ff.vimeocdn.com%2Fimages_v6%2Fshare%2Fplay_icon_overlay.png)
+
+![](https://www.tertiaryrobotics.com/pub/media/catalog/product/cache/c687aa7517cf01e65c009f6943c2b1e9/m/i/micro-servo-sg90.jpg)
 fig 3.4 servo motor (SG90) [10] 
 
 wire configuration of the servo motor(SG90)
