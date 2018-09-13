@@ -10,7 +10,7 @@
 ## 1.User Interface:
 |User|Machine|
 |----|-------|
-|Turn ON|TURNS ON|
+|Turn ON|Turns ON|
 |Input Floor Info.|Receive floor info.|
 ||Read floor info.|
 ||Send Completion Status|
@@ -32,7 +32,7 @@
 ||Leaves Cargo|
 
 
-# # Glass Box:
+## Glass Box:
 
 
 
