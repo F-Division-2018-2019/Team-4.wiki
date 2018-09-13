@@ -10,24 +10,29 @@
 ## 1.User Interface:
 |User|Machine|
 |----|-------|
-|||
-|||
-|||
+|Turn ON|TURNS ON|
+|Input Floor Info.|Receive floor info.|
+||Read floor info.|
+||Send Completion Status|
+|Receives completion status||
+|Turn OFF|Turns OFF|
 
-## 2:
+## 2:Moving
 |User|Machine|
 |----|-------|
-|||
-|||
-|||
-|||
+||Check floor info.|
+||Move to Destination|
 
-## 3.:
+
+## 3.:Holding
 |User|Machine|
 |----|-------|
-|||
-||
+|Place Cargo|Sense Cargo|
+||Holds Cargo|
+||Leaves Cargo|
 
-Usecase|Subfunction List
--------|----------------
-|User interface |  i |
+
+# # Glass Box:
+
+
+
