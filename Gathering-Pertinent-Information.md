@@ -220,6 +220,7 @@ A servo motors is a rotary actuator or linear actuator that allows for precise c
 # Servo motor(SG90):
 
 ![](https://www.tertiaryrobotics.com/pub/media/catalog/product/cache/c687aa7517cf01e65c009f6943c2b1e9/m/i/micro-servo-sg90.jpg)
+
 fig 3.4 servo motor (SG90) [10] 
 
 wire configuration of the servo motor(SG90)
