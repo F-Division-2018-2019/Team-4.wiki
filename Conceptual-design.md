@@ -39,4 +39,11 @@
 
 
 
+# Morphological Chart:
+
+
+ 
+
+
+
 
