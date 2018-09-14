@@ -20,7 +20,7 @@
 ## 2:Moving
 |User|Machine|
 |----|-------|
-||Check floor info.|
+||Check floor info to the respective floor|
 ||Move to Destination|
 
 
