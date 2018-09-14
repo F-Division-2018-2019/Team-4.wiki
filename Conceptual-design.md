@@ -30,7 +30,9 @@
 |Place Cargo|Sense Cargo|
 ||Holds Cargo|
 ||Leaves Cargo|
- BLACK BOX
+ 
+
+BLACK BOX
 ![](https://user-images.githubusercontent.com/42737215/45530775-331daa80-b7a1-11e8-8c6e-3fa191bbd087.png)
 
 ## Glass Box:
