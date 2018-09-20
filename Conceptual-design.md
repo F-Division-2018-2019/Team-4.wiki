@@ -45,9 +45,14 @@ BLACK BOX
 # Morphological Chart:
 
 
+  sl.no|functins|mean1|mean2|mean3|mean4|
+-------|--------|-------|----|------|-----|
+  |   1 |sensing |ultrasonic sensor|IR sensor|colour sensor|sound sensor|
+  |  2  |signal reception | bluetooth | Wi-fi | joystick |hotspot |
+  |  3| picking and unpicking|robotic gripper |helicopter |drone |      |
+  |4  |controlling|laptop|mobile |tablet |remote control |
+   |5  |transport |rack and pinion |   drnoe  | rope robot|conveyer belt|
+   |6  |termination|
  
-![morphogical chart](https://user-images.githubusercontent.com/42678014/45511360-72a4c080-b7ba-11e8-8054-528ea834d5b4.JPG)
-
-
 
 
