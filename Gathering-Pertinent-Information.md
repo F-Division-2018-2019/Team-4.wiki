@@ -131,7 +131,7 @@ lift, drag, thrust and weight.
 the force needed to keep an aircraft in the air is called "lift".it is produced by air flowing over the wings. The shape of the wings is designed in such a way that the air flowing over the top surface has to travel further and it therefore travels faster than the air under the wing.2. this causes the pressure of the air wing to be lower at the top and so effectively the wing and therefore the aircraft-is sucked up by this lower pressure.
    
 # Pick and place robot
-![](https://upload.wikimedia.org/wikipedia/commons/8/89/Pick_and_place_internals_of_surface_mount_machine.JPG)
+![](https://5.imimg.com/data5/HV/WQ/MY-3919825/pick-and-place-robot-500x500.jpg)
   Fig 2.3 pick and place robot[3]
  
 
@@ -428,8 +428,8 @@ A Breadboard is a construction base for prototyping of electronics. Originally i
 
 # REFERENCES:
 * [1]https://www.silverlit.com/a/wp-content/uploads/2017/10/84785_Drone-Gripper_05-1000x1000.jpg
-* [2]](https://cdn.pixabay.com/photo/2017/04/21/15/34/helicopter-2248989_960_720.png)
-* [3]https://upload.wikimedia.org/wikipedia/commons/8/89/Pick_and_place_internals_of_surface_mount_machine.JPG
+* [2]https://cdn.pixabay.com/photo/2017/04/21/15/34/helicopter-2248989_960_720.png
+* [3]https://5.imimg.com/data5/HV/WQ/MY-3919825/pick-and-place-robot-500x500.jpg
 * [4]https://upload.wikimedia.org/wikipedia/commons/3/3b/Carton_Conveyor.jpg
 * [5]https://i.ytimg.com/vi/BImzhz3UmAc/maxresdefault.jpg                               
 * [6]https://upload.wikimedia.org/wikipedia/commons/5/52/2_dc_motor.png
