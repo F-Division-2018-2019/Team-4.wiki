@@ -114,15 +114,16 @@ servomotors are connected by arduino and connected to the PWM pin of arudino. th
 4. ## Rope Robots
 5. ## Conveyor
 
- # Drones
+ ##  Drones
 ![fig 1 drones [1]](https://www.silverlit.com/a/wp-content/uploads/2017/10/84785_Drone-Gripper_05-1000x1000.jpg)
   Fig 2.1 drones [1]
 
 
 Working:The propeller converts the are in motion,the principle can be easily modeled by the  newtons third law and Bernoulli's principle  
 
- # Helicopter
+ ## Helicopter
 ![fig 2 helicopter [2]](https://cdn.pixabay.com/photo/2017/04/21/15/34/helicopter-2248989_960_720.png)
+
 Fig 2.2 helicopter [2]                                                                                                                
 
 
@@ -130,7 +131,7 @@ Lift is usually made by wings. Wings create lift because a relationship called t
 lift, drag, thrust and weight.
 the force needed to keep an aircraft in the air is called "lift".it is produced by air flowing over the wings. The shape of the wings is designed in such a way that the air flowing over the top surface has to travel further and it therefore travels faster than the air under the wing.2. this causes the pressure of the air wing to be lower at the top and so effectively the wing and therefore the aircraft-is sucked up by this lower pressure.
    
-# Pick and place robot
+## Pick and place robot
 ![](https://5.imimg.com/data5/HV/WQ/MY-3919825/pick-and-place-robot-500x500.jpg)
   
 
@@ -140,7 +141,7 @@ Fig 2.3 pick and place robot[3]
 Robotic pick and automation speeds up the process of picking parts up and placing them in new location ,increasing production rate. With many end of arm tooling option available, pick and place robot can be customized to fit specific production requirements. Moving large , small ,heavy or hard to handle products can be an easy task to automate in the factory line . Consistency is also a benefit of using a pic and place system The robot can be easily programmed and tooled 
  to provide multiple application if required . An increase in output with a pick and place robot offer long term savings to companies, with advancement in technology and affordability of robots, more pick and place robotic cells are being installed for automation application.
 
-# Conveyer
+## Conveyer
 ![](https://upload.wikimedia.org/wikipedia/commons/3/3b/Carton_Conveyor.jpg)
  fig 2.4 Conveyer [4]
 
@@ -148,7 +149,7 @@ Robotic pick and automation speeds up the process of picking parts up and placin
  Robot units builds custom made conveyers to your exact specification. We offer a standard range of belt conveyer which cover about 80% customer needs because we keep all components to build those conveyer in house we are able to deliver custom built belt conveyers within 7 days . Our standard components allow  us to build customer specified units from 40mm wide to 1200mm wide with a length of 6m .
 Standard robot units conveyors include ,belt conveyers ,modular belt conveyer , timing belt conveyor .Other conveyer built by robot units are curved modular conveyer ,chain conveyer ,  pallet conveyer. 
  
-# Rope Robot 
+## Rope Robot 
 ![fig 5 Rope robot [5]](https://i.ytimg.com/vi/BImzhz3UmAc/maxresdefault.jpg)
  Fig 2.5 Rope Robot
 
@@ -185,7 +186,7 @@ unlike most earlier programmable circuit boards, the arduino does not require th
 
 * Arduino Leonardo
 
-# Robot grippers
+## Robot grippers
  ![chinmay](https://c1.staticflickr.com/1/371/18816415465_76245dd9f8_b.jpg)
  fig 3.2 Robot grippers [7]
  
@@ -206,7 +207,7 @@ Robot grippers is used in engineering  for automating a process. Gripper is not 
 
 * Semi-professional 3D printed Robot grippers
     
- # D.C Geared Motor
+ ## D.C Geared Motor
  ![fig 8 D.C geared motor [8]](https://upload.wikimedia.org/wikipedia/commons/d/dc/Speedhub-schnitt.jpg)
   Fig 3.3 D C Geared motor [8]
  A geared D.C motor has a greater assembly attached to a the motor .The motor has great assembly attached to the motor is counted in terms of rotations of the shaft per minute and it is termed as RPM.The gear assembly helps in increasing the torque and reducing the speed. 
@@ -217,11 +218,11 @@ An electric motor is an electrical machine that converts electrical energy into 
 ![fig 9 motor [9]](https://upload.wikimedia.org/wikipedia/commons/f/f4/DC_Motor.jpg)
 
 
-# Servo motor
+## Servo motor
  
 A servo motors is a rotary actuator or linear actuator that allows for precise control of angular or linear position ,velocity and angular or linear position ,velocity and acceleration.It consist of suitable motor coupled to a sensor for position feedback.Servo motor are not a specific class of motor although the term servo motor is often used to refer to a motor suitable for use in a a closed loop control system. Servo motors are used in application such as robotics ,CNC machinery or automated manufacturing.
 
-# Servo motor(SG90):
+## Servo motor(SG90):
 
 ![](https://www.tertiaryrobotics.com/pub/media/catalog/product/cache/c687aa7517cf01e65c009f6943c2b1e9/m/i/micro-servo-sg90.jpg)
 
@@ -232,7 +233,7 @@ wire configuration of the servo motor(SG90)
 2. Red: Powers the motor typically +5V is used.
 3. Orange: PWM signal is given in through this wire to drive the motor.
 
-# SG90 Features:
+## SG90 Features:
 
 *Operating voltage is +5V typically
 
@@ -249,16 +250,16 @@ wire configuration of the servo motor(SG90)
 *Package includes gear horns and screws
  
 
-# Stepper motor
+## Stepper motor
 
  A stepper motor is a brushless D.C electric motor that divides a full rotation into number of equal steps.The motors position can then be commanded to move and hold at one of these steps without any position sensor for feedback as long as the motor is carefully sized to a application in respect to torque and speed. 
 
 
-# Unipolar motors:
+## Unipolar motors:
  
  A Unipolar stepper motor has one winding with center tap per phase. Each section winding is switched on for each direction of magnetic field. Since in this a magnetic pole can be reversed without switching the direction of current, the commutation circuit can be made very simple for each winding. Typically, given a phase, this center tap of each winding is made common: giving three leads per phase and six leads for a typical two phase motor. Often, these two phase commons are internally joined, so the motor has only five leads.
 
-# 28BYJ48- STEPPER MOTOR
+## 28BYJ48- STEPPER MOTOR
  fig 3.5 Stepper motor [11]
   ![](https://www.electrokit.com/uploads/productimage/41010/41010629.jpg)
 
@@ -304,12 +305,12 @@ wire configuration of the servo motor(SG90)
 
 
 
- # Bipolar motors: 
+ ## Bipolar motors: 
 
 Bipolar motors have a single winding per phase. The current in a windings needs to be reversed in order to reverse a magnetic poles, so the driving circuit must be more complicated, typically with H-Bridge arrangement(however there are several off the shelf driver chips available to make this a simple affairs). There are two leads per phase, none are common.
 
 
-# NEMA17: 
+## NEMA17: 
 Fig 3.6 Nema17 [12]
 ![](https://ae01.alicdn.com/kf/HTB1YWRJIXXXXXa_XpXXq6xXFXXXx/9deg-Nema-17-Bipolar-Stepper-Motor-0-9A-36Ncm-51oz-in-17HM15-0904S.jpg_640x640.jpg)
  
@@ -344,8 +345,10 @@ It is 4.2 kgcm stepper motor for a high torque applications.
 * Width:42.3mm
 
 
-# TWO CHANNEL RELAY BOARD
+## TWO CHANNEL RELAY BOARD
+
 fig 3.7 Two channel relay board [13]
+
 ![](https://potentiallabs.com/cart/image/cache/2-ch-relay-module-1-800x800.jpg)
  
 
@@ -355,10 +358,11 @@ Relay breakout board helps to switch AC devices. It has two channels that it can
  * Relay terminals are accessible with screw terminals.
  * The on board relay can handle current up to 10A.
 
-# RACK AND PINION
- fig.3.8 Rack and pinon [14]
+## RACK AND PINION
+ 
 ![](https://5.imimg.com/data5/TG/LQ/MY-23422471/rack-pinions-500x500.jpg)
   
+fig.3.8 Rack and pinon [14]
 
 A rack and pinion is type of linear actuator that comprises a pair of gears which convert rotational motion into linear motion. A circular gear called "the pinion" engages teeth on a linear "gear" bar called "the rack", rotational motion applied with the pinion causes the rack to move relative to the pinion, there by translating the rotational motion of the pinion into linear motion.
 
@@ -375,7 +379,7 @@ A generating rack is rack outline used to indicate tooth details and dimensions 
    The rack carries the full load of the actuator directly and so the driving pinion is usually small, so that the gear ratio reduces the torque required. This force, thus torque, may still be substantial and so it is common for their to be a reduction gear immediately before this by either a gear or worm gear reduction. Rack gears have a higher ratio, thus require a greater driving torque, than screw actuators.
 
 
-# ROPE AND PULLEY DRIVE
+## ROPE AND PULLEY DRIVE
 ![](https://upload.wikimedia.org/wikipedia/commons/e/e9/Four_pulleys.svg)
 
 fig.3.9 Rope and pulley drive [15]
@@ -396,7 +400,7 @@ If the rope and pulley system does not dissipate or store energy, then it's mech
 2. Movable
 3. Compound
 
-#  IR SENSORS
+##  IR SENSORS
 
 ![chinmay](https://upload.wikimedia.org/wikipedia/commons/d/da/Infrared_Transceiver_Circuit.jpg)
  
@@ -410,7 +414,7 @@ IR sensors or infrared sensors are light based sensor that are used in various a
 
  Different applications where IR Sensor is implemented are Mobile phones, Robots, Industrial assembly, Automobiles etc.
 
- #  UITRASONIC SENSORS
+##  UITRASONIC SENSORS
 
 ![](https://c1.staticflickr.com/7/6194/6127156369_f86154d835_b.jpg)
 
@@ -422,7 +426,7 @@ An Ultrasonic sensor is a non-contact type device that can be used to measure di
 
  For example: Arduino based Range Finder is a simple project using Ultrasonic Senor i.e. Portable ultrasonic range meter.
 
-# BREADBOARD
+## BREADBOARD
  
 ![chinmay](https://upload.wikimedia.org/wikipedia/commons/5/5a/Final_render_pic_on_breadboard.png)
  
