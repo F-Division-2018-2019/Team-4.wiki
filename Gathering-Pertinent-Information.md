@@ -115,7 +115,7 @@ servomotors are connected by arduino and connected to the PWM pin of arudino. th
 5. ## Conveyor
 
  # Drones
-![fig 1 drones [1]](https://cdn.pixabay.com/photo/2018/07/09/07/26/drones-images-3525497_960_720.jpg)
+![fig 1 drones [1]](https://www.silverlit.com/a/wp-content/uploads/2017/10/84785_Drone-Gripper_05-1000x1000.jpg)
   Fig 2.1 drones [1]
 
 
@@ -427,7 +427,7 @@ A Breadboard is a construction base for prototyping of electronics. Originally i
 |3.|D.C Geared Motor|Rs. 849|
 
 # REFERENCES:
-* [1]https://cdn.pixabay.com/photo/2018/07/09/07/26/drones-images-3525497_960_720.jpg
+* [1]https://www.silverlit.com/a/wp-content/uploads/2017/10/84785_Drone-Gripper_05-1000x1000.jpg
 * [2]](https://cdn.pixabay.com/photo/2017/04/21/15/34/helicopter-2248989_960_720.png)
 * [3]https://upload.wikimedia.org/wikipedia/commons/8/89/Pick_and_place_internals_of_surface_mount_machine.JPG
 * [4]https://upload.wikimedia.org/wikipedia/commons/3/3b/Carton_Conveyor.jpg
