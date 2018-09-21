@@ -132,7 +132,9 @@ the force needed to keep an aircraft in the air is called "lift".it is produced 
    
 # Pick and place robot
 ![](https://5.imimg.com/data5/HV/WQ/MY-3919825/pick-and-place-robot-500x500.jpg)
-  Fig 2.3 pick and place robot[3]
+  
+
+Fig 2.3 pick and place robot[3]
  
 
 Robotic pick and automation speeds up the process of picking parts up and placing them in new location ,increasing production rate. With many end of arm tooling option available, pick and place robot can be customized to fit specific production requirements. Moving large , small ,heavy or hard to handle products can be an easy task to automate in the factory line . Consistency is also a benefit of using a pic and place system The robot can be easily programmed and tooled 
@@ -169,9 +171,9 @@ Standard robot units conveyors include ,belt conveyers ,modular belt conveyer , 
 Arduino is a widely used open source micro controller board based on micro chip,ATmega328P micro controller and developed  
 by Arduino.cc..The board is equipped with sets of digital and analog input / output (I/O)[ins that may be interfaced to various expansion boards(shields)and other circuits .The board features 14 digital pins and 6 analog pins.It is programmable with the arduino IDE(Integrated Development Environment)via a type  B USB cable.It can be powered by a USB cable or by an external 9 volt battery,though it accepts voltages between 7 and 20 volts.It is also similar to the arduino nano and Leonardo.
  Uses of arduino  uno for engineering students has a great benefit in creating their own projects and working model. Arduino board was designed in the Interaction Design Institute Intended  for students without a background in electronics and programming concept. Arduino board is an open source platform used to make electronics projects.It consists of both micro controller and part of the software or Integrated Development Environment(IDE) that runs on your P.C ,used to write and upload computer code to the physical board.The platform of an arduino has become very famous with designer or students just starting out with electronics ,and for excellent cause .
-# Types of arduino boards 
+### Types of arduino boards 
 unlike most earlier programmable circuit boards, the arduino does not require the separate part of hardware inorder to program a new code on to the board you can just use a USB cable.As well the arduino IDE uses a basic version of C++ ,making it simpler to learn the program. At last , arduino board offers a typical form factor that breaks out the function of the microcontroller into more available package.
-# Different types of arduino boards
+###  Different types of arduino boards
 
 * Arduino UNO(R3)
 
@@ -213,6 +215,8 @@ Robot grippers is used in engineering  for automating a process. Gripper is not 
 An electric motor is an electrical machine that converts electrical energy into mechanical energy.Most electric motors operate through the interaction between the motors magnetic field and winding currents to generate force in the form of rotation.Electric motors can be powered by D.C current sources,such as from batteries,motor vehicles or rectifiers or by A.C sources such as from batteries ,motor vehicles or rectifiers by A.C sources such as power grid, inverters or electrical motors.An electric generator is mechanically identical to an electric motors , but operates in reverse direction ,accepting mechanical energy into electrical energy.
  Electrical motors produce linear or rotatory force and can be distinguished from devices such as magnetic solenoid and loud speakers that convert electricity into motion but do not generate usable mechanical force,which are respectively referred to as actuators and transducers.
 ![fig 9 motor [9]](https://upload.wikimedia.org/wikipedia/commons/f/f4/DC_Motor.jpg)
+
+
 # Servo motor
  
 A servo motors is a rotary actuator or linear actuator that allows for precise control of angular or linear position ,velocity and angular or linear position ,velocity and acceleration.It consist of suitable motor coupled to a sensor for position feedback.Servo motor are not a specific class of motor although the term servo motor is often used to refer to a motor suitable for use in a a closed loop control system. Servo motors are used in application such as robotics ,CNC machinery or automated manufacturing.
@@ -249,7 +253,8 @@ wire configuration of the servo motor(SG90)
 
  A stepper motor is a brushless D.C electric motor that divides a full rotation into number of equal steps.The motors position can then be commanded to move and hold at one of these steps without any position sensor for feedback as long as the motor is carefully sized to a application in respect to torque and speed. 
 
- # Unipolar motors:
+
+# Unipolar motors:
  
  A Unipolar stepper motor has one winding with center tap per phase. Each section winding is switched on for each direction of magnetic field. Since in this a magnetic pole can be reversed without switching the direction of current, the commutation circuit can be made very simple for each winding. Typically, given a phase, this center tap of each winding is made common: giving three leads per phase and six leads for a typical two phase motor. Often, these two phase commons are internally joined, so the motor has only five leads.
 
@@ -302,6 +307,7 @@ wire configuration of the servo motor(SG90)
  # Bipolar motors: 
 
 Bipolar motors have a single winding per phase. The current in a windings needs to be reversed in order to reverse a magnetic poles, so the driving circuit must be more complicated, typically with H-Bridge arrangement(however there are several off the shelf driver chips available to make this a simple affairs). There are two leads per phase, none are common.
+
 
 # NEMA17: 
 Fig 3.6 Nema17 [12]
@@ -368,9 +374,11 @@ A generating rack is rack outline used to indicate tooth details and dimensions 
 
    The rack carries the full load of the actuator directly and so the driving pinion is usually small, so that the gear ratio reduces the torque required. This force, thus torque, may still be substantial and so it is common for their to be a reduction gear immediately before this by either a gear or worm gear reduction. Rack gears have a higher ratio, thus require a greater driving torque, than screw actuators.
 
+
 # ROPE AND PULLEY DRIVE
 ![](https://upload.wikimedia.org/wikipedia/commons/e/e9/Four_pulleys.svg)
-  fig.3.9 Rope and pulley drive [15]
+
+fig.3.9 Rope and pulley drive [15]
 
 
 A rope and pulley system-that is, a block and tackle is characterized by the use of a single continuous rope to transmit a tension force around one or more pulleys to lift or move a load-the rope may be a light line or a strong cable. This system is included in the list of simple machines identified by renaissance scientists.
@@ -383,15 +391,16 @@ If the rope and pulley system does not dissipate or store energy, then it's mech
 
    In equilibrium, the forces on the moving block must sum to zero. In addition the tension in the rope must be same for   each of it's parts. This means that the two parts of the rope supporting the moving block must each support half the load.
 
-* types of pulley systems:
+* Types of pulley systems:
 1. Fixed 
 2. Movable
 3. Compound
 
 #  IR SENSORS
-Fig.3.10 IR Sensors [16]
+
 ![chinmay](https://upload.wikimedia.org/wikipedia/commons/d/da/Infrared_Transceiver_Circuit.jpg)
  
+Fig.3.10 IR Sensors [16]
 
 IR sensors or infrared sensors are light based sensor that are used in various applications like proximity and object detection. IR Sensors are used as proximity sensors in almost all mobile phones.
 
@@ -404,6 +413,7 @@ IR sensors or infrared sensors are light based sensor that are used in various a
  #  UITRASONIC SENSORS
 
 ![](https://c1.staticflickr.com/7/6194/6127156369_f86154d835_b.jpg)
+
 Fig.3.11 ultra sonic sensor [17] 
 
 An Ultrasonic sensor is a non-contact type device that can be used to measure distance as well as velocity of an object. An Ultrasonic sensor works based on the properties of the sound waves with frequency greater than that of the human audible range.
@@ -413,13 +423,16 @@ An Ultrasonic sensor is a non-contact type device that can be used to measure di
  For example: Arduino based Range Finder is a simple project using Ultrasonic Senor i.e. Portable ultrasonic range meter.
 
 # BREADBOARD
- Fig.3.12 Breadboard [18]
+ 
 ![chinmay](https://upload.wikimedia.org/wikipedia/commons/5/5a/Final_render_pic_on_breadboard.png)
  
+Fig.3.12 Breadboard [18]
 
 A Breadboard is a construction base for prototyping of electronics. Originally it was literally a breadboard , a polished piece of wood user for slicing bread. Because the solderless beardboard does not require soldering, it is reusable. This makes it easy to use for creating temporary prototypes and experimenting with circuit design. For this reason, solderless breadboard are also popular with students and in technological education. Older breadboard types did not have this property. A stripboard and similar prototyping printed circuits boards, which are used to build semi-permanent soldered prototypes or one-offs, cannot easily be reused. A variety of electronic systems may be prototyped by using breadboards, from analog and digital circuits to complete central processing units(CPUs).
 
 # Cost Estimation:
+
+
 |Sl.No.|Items|Price|
 |------|-----|-----|
 |1.|Arduino Uno R3|Rs. 299|
@@ -427,6 +440,8 @@ A Breadboard is a construction base for prototyping of electronics. Originally i
 |3.|D.C Geared Motor|Rs. 849|
 
 # REFERENCES:
+
+
 * [1]https://www.silverlit.com/a/wp-content/uploads/2017/10/84785_Drone-Gripper_05-1000x1000.jpg
 * [2]https://cdn.pixabay.com/photo/2017/04/21/15/34/helicopter-2248989_960_720.png
 * [3]https://5.imimg.com/data5/HV/WQ/MY-3919825/pick-and-place-robot-500x500.jpg
@@ -434,7 +449,7 @@ A Breadboard is a construction base for prototyping of electronics. Originally i
 * [5]https://i.ytimg.com/vi/BImzhz3UmAc/maxresdefault.jpg                               
 * [6]https://upload.wikimedia.org/wikipedia/commons/5/52/2_dc_motor.png
 * [7]https://c1.staticflickr.com/1/371/18816415465_76245dd9f8_b.jpg
-*  [8]https://upload.wikimedia.org/wikipedia/commons/4/4f/Kleinbahn_H0_scale_model_railway_original_DC_Motor_and_worm_gears.jpg
+*   [8]https://upload.wikimedia.org/wikipedia/commons/4/4f/Kleinbahn_H0_scale_model_railway_original_DC_Motor_and_worm_gears.jpg
 * [9]https://upload.wikimedia.org/wikipedia/commons/f/f4/DC_Motor.jpg
 * [10]https://c1.staticflickr.com/1/623/32274695186_01078d8914_b.jpg
 * [11]https://www.electrokit.com/uploads/productimage/41010/41010629.jpg
