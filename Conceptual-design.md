@@ -57,7 +57,7 @@
 |4|Picking and unpicking| Robotic gripper | Hook | Vertical platforms |  
 |5|Controlling| Laptop| Mobile | Tablet | Remote | Joystick |
 |6|Transport |Drone|Rope robot|Conveyor belt|Rack and pinion|
-|7|Indication after the cargo is picked|LEDs|Beep Sound|LCD| 
+|7|Indication after the cargo is picked|LEDs|Beep Sound|LCD|Vibrate| 
 
  
 
