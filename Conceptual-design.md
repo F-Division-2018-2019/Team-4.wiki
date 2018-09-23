@@ -47,11 +47,13 @@ BLACK BOX
 
 |Sl. No|Functions|Mean 1|Mean 2|Mean 3|Mean 4|
 |------|---------|------|------|------|------|
-|1|Sensing |Ultrasonic sensor|IR sensor|Sound sensor|
-|2|Accepting the Signal | Bluetooth | Wi-fi | RF Module | Arduino |
-|3|Picking and unpicking| Robotic gripper | Hook | Vertical platforms |  
-|4|Controlling| Laptop| Mobile | Tablet | Remote |
-|5|Transport |Drone|Rope robot|Conveyor belt|Rack and pinion| 
+|1|Energy Input|Batteries|Power supply Adapters|Solar Panel with Battery|
+|2|Sensing |Ultrasonic sensor|IR sensor|Sound sensor|PIR|
+|3|Accepting the Signal | Bluetooth | Wi-fi | RF Module | Arduino |
+|4|Picking and unpicking| Robotic gripper | Hook | Vertical platforms |  
+|5|Controlling| Laptop| Mobile | Tablet | Remote | Joystick |
+|6|Transport |Drone|Rope robot|Conveyor belt|Rack and pinion|
+|7|Indication after the cargo is picked|LEDs|Beep Sound|LCD| 
 
  
 
