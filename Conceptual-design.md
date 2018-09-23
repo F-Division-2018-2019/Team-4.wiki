@@ -33,6 +33,14 @@
 |Place Cargo|Sense Cargo|
 ||Holds Cargo|
 ||Leaves Cargo|
+
+##list of inputs and outputs
+
+|input|outputs|
+|------|------|
+|
+
+
  
 
 # BLACK BOX
