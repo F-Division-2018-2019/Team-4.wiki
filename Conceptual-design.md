@@ -34,15 +34,6 @@
 ||Holds Cargo|
 ||Leaves Cargo|
 
-##list of inputs and outputs
-
-|input|outputs|
-|------|------|
-|
-
-
- 
-
 # BLACK BOX
 
 ![black box](https://user-images.githubusercontent.com/42678014/45929023-ba210e80-bf69-11e8-8fbd-14024612513a.JPG)
