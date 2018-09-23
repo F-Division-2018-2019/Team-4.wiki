@@ -5,6 +5,9 @@
 
 # Table 2.2   Use case Diagram
 
+![use cases](https://user-images.githubusercontent.com/42678014/45929328-aaa3c480-bf6d-11e8-9990-ef5f211f60a1.JPG)
+
+
 # Use Cases:-
 
 ## 1. User Interface:
