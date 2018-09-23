@@ -122,7 +122,7 @@ servomotors are connected by arduino and connected to the PWM pin of arudino. th
 Working:The propeller converts the are in motion,the principle can be easily modeled by the  newtons third law and Bernoulli's principle  
 
  ## Helicopter
-![fig 2 helicopter [2]](https://cdn.pixabay.com/photo/2017/04/21/15/34/helicopter-2248989_960_720.png)
+![](https://g.foolcdn.com/editorial/images/440311/ch-53k-is-lockheed-martin_large.jpg)
 
 Fig 2.2 helicopter [2]                                                                                                                
 
