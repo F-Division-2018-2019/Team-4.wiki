@@ -48,9 +48,9 @@ BLACK BOX
 |Sl. No|Functions|Mean 1|Mean 2|Mean 3|Mean 4|
 |------|---------|------|------|------|------|
 |1|Sensing |Ultrasonic sensor|IR sensor|Sound sensor|
-|2|Signal reception |Bluetooth | Wi-fi | Joystick |Hot spot |
-|3|Picking and unpicking|Robotic gripper |Hook |Vertical platforms|  
-|4|Controlling|Laptop|Mobile |Tablet |Remote control |
+|2|Accepting the Signal | Bluetooth | Wi-fi | RF Module | Arduino |
+|3|Picking and unpicking| Robotic gripper | Hook | Vertical platforms |  
+|4|Controlling| Laptop| Mobile | Tablet | Remote |
 |5|Transport |Drone|Rope robot|Conveyor belt|Rack and pinion| 
 
  
