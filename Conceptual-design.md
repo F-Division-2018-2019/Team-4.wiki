@@ -7,7 +7,7 @@
 
 # Use Cases:-
 
-## 1.User Interface:
+## 1. User Interface:
 |User|Machine|
 |----|-------|
 |Turn ON|Turns ON|
@@ -17,14 +17,14 @@
 |Receives completion status||
 |Turn OFF|Turns OFF|
 
-## 2:Moving
+## 2. Moving
 |User|Machine|
 |----|-------|
 ||Check floor info to the respective floor|
 ||Move to Destination|
 
 
-## 3.:Holding
+## 3. Holding
 |User|Machine|
 |----|-------|
 |Place Cargo|Sense Cargo|
@@ -32,10 +32,11 @@
 ||Leaves Cargo|
  
 
-BLACK BOX
-![](https://user-images.githubusercontent.com/42737215/45530775-331daa80-b7a1-11e8-8c6e-3fa191bbd087.png)
+# BLACK BOX
 
-## Glass Box:
+![black box](https://user-images.githubusercontent.com/42678014/45929023-ba210e80-bf69-11e8-8fbd-14024612513a.JPG)
+
+# Glass Box:
 
 
 ![glass box](https://user-images.githubusercontent.com/42678014/45510597-4be58a80-b7b8-11e8-8c4c-bc22723c3ea9.JPG)
