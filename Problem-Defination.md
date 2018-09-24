@@ -29,7 +29,7 @@ THE FOLLOWING ARE THE INFORMATION OBTAINED FROM THE WEBSITE SEARCH,LITERACY SOUR
 | Observation and from Lit.Survey | Requirements |
 | ------------------------------- | ------------ |
 | Based on the handling of cargo | The cargo must be optimally arranged then shifted |
-| The cables slag on increased temperature | The cables must be temperature resistant |
+| The Rope slag on increased temperature | The ropes must be temperature resistant |
 
 ## A list of design objectives:
 1. Machine must shift cargo efficiently.
