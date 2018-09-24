@@ -41,12 +41,12 @@ THE FOLLOWING ARE THE INFORMATION OBTAINED FROM THE WEBSITE SEARCH,LITERACY SOUR
 
 Priority among various objectives is set through a technique called Pair-wise Comparison Chart(PCC)
 
-| Goals |safety | Speed | Affordable | portable | Score |
-| ----- | -------- | ---------- | ---------- | ------------- | ----- |
+| Goals | Safety | Speed | Cost | Portability | Score |
+| ----- | ------ | ----- | ---- |--------------| ----- |
 | Safety    | ***** | 1 | 1 | 1 | 3 |
 | Speed     | 0 | ***** | 0 | 0 | 0 | 
-| Affordable| 0 | 1 | ***** | 0 | 1 | 
-| Portable  | 0 | 1 | 1 | ***** | 2 |
+| Cost | 0 | 1 | ***** | 0 | 1 | 
+| Portability  | 0 | 1 | 1 | ***** | 2 |
 
 
 Ranking the objectives in the order of decreasing value of importance and the list is 
