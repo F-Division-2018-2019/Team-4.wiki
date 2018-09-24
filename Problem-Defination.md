@@ -62,10 +62,9 @@ Ranking the objectives in the order of decreasing value of importance and the li
 
 1. The overall dimension of the machine should not exceed 9/5/12 inches. 
 2. Machine should lift a minimum weight of 200 gm.
-3. Device should be fixed to one place.
-4. The cost of the device should not exceed Rs.4000
-5. The dimension of cargo is 10*10 cm.
-6. The maximum height that the device can reach is 5 feet.
+3. The cost of the device should not exceed Rs.4000
+4. The dimension of cargo is 10*10 cm.
+5. The maximum height that the device can reach is 5 feet.
 
 ## Version 1.2
  Design a device for the shifting of carton cargo from one building to other.the machine should be user friendly,safe to use,have more working efficiency with the sensibility of cargo. The overall dimension of the machine should not exceed 9 * 5 * 12 inches, dimension of the cargo is 10*10 cm and it could cost less than Rs.4000 and able to lift the minimum weight of 200 gm
