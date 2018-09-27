@@ -44,7 +44,7 @@ Uses conveyor belt,robotic arm,DC motors and hydrolic lift.
 
 ![](https://user-images.githubusercontent.com/42678014/46155055-18b0fa00-c294-11e8-8bb5-d0794a14dd5e.jpeg)
 * Uses grippers for picking and unpicking the cargo.
-* Drones use rotors for locomotion.
+* Drones use propellers for locomotion.
 
 
 # Design Idea 4
@@ -69,3 +69,17 @@ Uses conveyor belt,robotic arm,DC motors and hydrolic lift.
 |+ve|0|29|20|23|
 |-ve|0|0|23|13|
 |TOTAL|0|29|-3|10|
+
+
+# JUSTIFICATION
+
+
+## COST
+
+
+|DESIGN NUMBER|SCORE|JUSTIFICATION|
+|-------------|-----|-------------|
+|DESIGN 2|+|Because the design requires motors,sensors and geared wheels, the cost will be more.|
+|DESIGN 3|--|Because Drones require propellers ,motors and sensor, the total cost will be more.| 
+|DESIGN 3|++|The components to be used in this system are of affordable price.|
+
