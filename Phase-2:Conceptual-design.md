@@ -13,8 +13,8 @@
 |Objective|Weightage|
 |---------|---------|
 |Cost|9|
-|Safety|7|
-|Speed|5|
+|Safety|5|
+|Speed|7|
 |Portability|3|
 
 
@@ -58,3 +58,14 @@ Uses conveyor belt,robotic arm,DC motors and hydrolic lift.
 * Uses Geared Wheels and DC motors for locomotion. 
 * A flexible link is mounted on the clamp for picking.
 
+# PUGH CHART
+
+|OBJECTIVE|DESIGN IDEA 1|DESIGN IDEA 2|DESIGN IDEA 3|DESIGN IDEA 4|
+|---------|-------------|-------------|-------------|-------------|
+|COST|DATUM|+|--|++|
+|SAFETY|DATUM|++|-|+|
+|SPEED|DATUM|+|++|-|
+|PORTABILITY|DATUM|+|++|--|
+|+ve|0|29|20|23|
+|-ve|0|0|23|13|
+|TOTAL|0|29|-3|10|
