@@ -3,7 +3,7 @@
  |---------|-------------|----------------------|--------|-----------|
  | Adopter |  ---   | 12V|1| ---|
  |DC Motor| --- | 60 rpm|1|---|
- |Gear T32 N28|||||
+ |Gear P32 N28|||||
  |Gear P32 N68|||||
  |Motor holder|||||
  |Plastic joint|||||
@@ -13,6 +13,7 @@
  |O-shaft collar|||||
  |O-sleeve bearing|||||
  |Shaft||||||
+ |Gear shaft|||||
 
 # Flow chart:
 
