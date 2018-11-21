@@ -11,11 +11,9 @@ The greatest demand in day to day life has increased for robotic machines ,due t
 
 ## FlyingROS:
 
- [19]
-
 1.ABOUT THIS PROJECT
 Flyingros is built as a part of a collaborative project between UCL/Civil and Environmental Engineering department and MIT (Boston) which intends to demonstrate the feasibility of automated construction of buildings using multi-rotors.
-For this project, we have to make a complete application from the localisation to a control interface. Feel free to take our project as example for yours.
+For this project, we have to make a complete application from the localisation to a control interface[19]. Feel free to take our project as example for yours.
 Developed in this project :
 * 	Indoor & outdoor localisation
 *	Fixed laser localisation system
@@ -28,10 +26,7 @@ To achieve the autonomous flight, the most crucial part is the localisation syst
 
 ##  Simple Robotic Hand:
 
- [20]
-
-
-Basic movements:
+Basic movements:[20]
 •	Servo0 - Base rotation 180° degrees
 •	During Servo1 - Arm up/down 90° degrees - but using angular mechanism to utilise 180° servo movement
 •	Servo2 - Hand up/down 160°degrees - limited by design
@@ -66,22 +61,22 @@ When the hand is in horizontal position, the force required to move it up is at 
 
 ## Ultrasonic Object Detection Project:
 
-[21]
+
  
-Ultra sonic object is a very effective system where it is used in a various industries where their are conveyor belts and the objects are taken from one end to other. this system is used to count the objects passing through a point with the help of ultra sonic sensors .the LCD screen is used detect the object in the sensor as well as the distance at the objects detected .the system produces the buzz sound after detection with a particular range and entire system is consisting of transformers.
+Ultra sonic object is a very effective system where it is used in a various industries where their are conveyor belts and the objects are taken from one end to other. this system is used to count the objects passing through a point with the help of ultra sonic sensors .the LCD screen is used detect the object in the sensor as well as the distance at the objects detected .the system produces the buzz sound after detection with a particular range and entire system is consisting of transformers[21].
 as the system turned on it senses the object within its range when the object comes nearer it detects and shows the distance at which the object is found and the buzz continuous as long as the object is in range.   
 
 ## How to make The Rope Car Robot:
 
-[22]
 
-Throughout the history of robot development, most of the subjects are based on wheeled mobile robots and are moving on the floor. In this paper, a different kind of robot design, rope climbing robot, will be discussed. It is a robot that climbs along a rope and therefore can move across the space through the rope. This robot needs only a DC motor and two servo motors for the climbing operation. The advantages of the proposed robot are low energy consumption, low cost, easy to control and build. This research is focused on the mechanical design and implementation of the robot. During the development stage, this proposed robot design was tested with 2 tasks and had been used in a rope climbing competition for a robotic competition in Malaysia. The result of the competition was very encouraging and proved that the robot design is applicable. This rope climbing robot can be applied to transport goods in a factory or transport casualty in rescue operation.
+
+Throughout the history of robot development, most of the subjects are based on wheeled mobile robots and are moving on the floor. In this paper, a different kind of robot design, rope climbing robot, will be discussed. It is a robot that climbs along a rope and therefore can move across the space through the rope. This robot needs only a DC motor and two servo motors for the climbing operation. The advantages of the proposed robot are low energy consumption, low cost, easy to control and build. This research is focused on the mechanical design and implementation of the robot[22]. During the development stage, this proposed robot design was tested with 2 tasks and had been used in a rope climbing competition for a robotic competition in Malaysia. The result of the competition was very encouraging and proved that the robot design is applicable. This rope climbing robot can be applied to transport goods in a factory or transport casualty in rescue operation.
 
 ##  Line sensors for cheap Robots
 
-[23]
+
 WORKING;
-This type of robot has 4 IR sensors that can scan the path. if the right and left sensors are of the same value and the values of them are different from the middle or front  sensor the robot is on the line and the motors running forward.else the robot is out of line so the robot keeps moving till one of the side sensor value changes than it turns to the direction that the sensor value is changed.
+This type of robot has 4 IR sensors that can scan the path. if the right and left sensors are of the same value and the values of them are different from the middle or front  sensor the robot is on the line and the motors running forward.else the robot is out of line so the robot keeps moving till one of the side sensor value changes than it turns to the direction that the sensor value is changed[23].
 STEPS
 * making the circuit boards 
 * soldering components
@@ -95,15 +90,15 @@ STEPS
 
 ## Arduino Robot Arm:
 
-[24]
+
 The entire arm will be designed from some scarp materials and servos.the arm has been built with cardboard's and the individual parts have been locked to servo motors  servo motors are serving as the joints of the robotic arm.
-servomotors are connected by arduino and connected to the PWM pin of arudino. their are eight buttons out of these four buttons are to control the four servo motors.one button is used for the clockwise rotation and the other button is used for anticlockwise of mini robot arm.
+servomotors are connected by arduino and connected to the PWM pin of arduino[24]. their are eight buttons out of these four buttons are to control the four servo motors.one button is used for the clockwise rotation and the other button is used for anticlockwise of mini robot arm.
     
 
 ## How to make rope climbing robots:
 
- [25]
-  The rope climbing robot is one of the best alternative to reduce the workload of human beings and for the efficient working with the help of rope climbing robots its becoming more easy for human beings to transfer the objects from one place to other,from one building to other.rope robot has become very easy for the gripping purpose.it has many of its application in our day to day life 
+ 
+  The rope climbing robot is one of the best alternative to reduce the workload of human beings and for the efficient working with the help of rope climbing robots its becoming more easy for human beings to transfer the objects from one place to other,from one building to other[25].rope robot has become very easy for the gripping purpose.it has many of its application in our day to day life 
 
 
 # Available Solution:
@@ -430,9 +425,9 @@ An Ultrasonic sensor is a non-contact type device that can be used to measure di
  
 ![chinmay](https://upload.wikimedia.org/wikipedia/commons/5/5a/Final_render_pic_on_breadboard.png)
  
-Fig.3.12 Breadboard [18]
+Fig.3.12 Breadboard 
 
-A Breadboard is a construction base for prototyping of electronics. Originally it was literally a breadboard , a polished piece of wood user for slicing bread. Because the solderless beardboard does not require soldering, it is reusable. This makes it easy to use for creating temporary prototypes and experimenting with circuit design. For this reason, solderless breadboard are also popular with students and in technological education. Older breadboard types did not have this property. A stripboard and similar prototyping printed circuits boards, which are used to build semi-permanent soldered prototypes or one-offs, cannot easily be reused. A variety of electronic systems may be prototyped by using breadboards, from analog and digital circuits to complete central processing units(CPUs).
+A Breadboard is a construction base for prototyping of electronics. Originally it was literally a breadboard , a polished piece of wood user for slicing bread[18]. Because the solderless beardboard does not require soldering, it is reusable. This makes it easy to use for creating temporary prototypes and experimenting with circuit design. For this reason, solderless breadboard are also popular with students and in technological education. Older breadboard types did not have this property. A stripboard and similar prototyping printed circuits boards, which are used to build semi-permanent soldered prototypes or one-offs, cannot easily be reused. A variety of electronic systems may be prototyped by using breadboards, from analog and digital circuits to complete central processing units(CPUs).
 
 # Cost Estimation:
 
