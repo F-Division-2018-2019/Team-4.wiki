@@ -434,9 +434,13 @@ A Breadboard is a construction base for prototyping of electronics. Originally i
 
 |Sl.No.|Items|Price|
 |------|-----|-----|
-|1.|Arduino Uno R3|Rs. 299|
+|1.|Arduino Uno R3|Rs. 415|
 |2.|Robot Grippers|Rs. 700|
-|3.|D.C Geared Motor|Rs. 849|
+|3.|Johnson 60rpm Motor|Rs. 849|
+|4.|Shaft|Rs.130|
+|5.|Servo motors|Rs.170|
+|6.|Gear|Rs.170|
+|7.|Jumper cables|Rs.|50|
 
 # REFERENCES:
 
