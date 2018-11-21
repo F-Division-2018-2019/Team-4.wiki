@@ -33,7 +33,7 @@ Uses conveyor belt,robotic arm,DC motors and hydrolic lift.
 
 
 # Design Idea 2
-
+![](https://photos.app.goo.gl/s2q4myt29tioPMrx5)
 * Uses Four bar mechanism For locomotion
 * A Rack and Pinion Lift is connected as to shift the cargo from different floors. 
 * This system uses a stepper motor for 180 degree rotation of rack and pinion lift system.
