@@ -1,7 +1,7 @@
 # Bill Of Materials:
  |Part name|Material used|Description about part|Quantity|Fabrication|
  |---------|-------------|----------------------|--------|-----------|
- | Adopter |  ---   | 12V|1| ---|
+ | Battery |  ---   | 12V|1| ---|
  |DC Motor| --- | 60 rpm|1|---|
  |Gear P32 N28|||||
  |Gear P32 N68|||||
@@ -9,11 +9,13 @@
  |Plastic joint|||||
  |Final couple|||||
  |Crank|||||
- |Box|||||
+ |Base|||||
  |O-shaft collar|||||
  |O-sleeve bearing|||||
  |Shaft||||||
  |Gear shaft|||||
+ |Nut|||||
+ |Bolt|||||
 
 # Flow chart:
 
