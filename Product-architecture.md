@@ -1,5 +1,5 @@
 # Clustering of subsystems:
-![]( https://user-images.githubusercontent.com/42737215/46099380-3f175c80-c1e4-11e8-9bb3-c65888891004.PNG)
+![](https://user-images.githubusercontent.com/42737215/48975642-b447c680-f09b-11e8-9298-7a1aa773c864.PNG)
 
 # Subsystems list:
 
