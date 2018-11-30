@@ -76,7 +76,7 @@ Ranking the objectives in the order of decreasing value of importance and the li
 
 
 ## Revised Problem Definition:
-  Design a device for the shifting of cargo which is manually placed. Overall dimension of the device must be 9 * 5 * 12 inches, device must be affordable, less energy consuming, user friendly, portable, easily handle-able. The device should be able to lift a minimum weight of 100 gm.The budget of the machine should not exceed Rs.4000 and should reach the maximum height of 5 feet. 
+  Design a device for the shifting of cargo which is manually placed. Overall dimension of the device must be 9 * 6 * 17 inches.The device must be affordable, user friendly, portable. The device should be able to lift a minimum weight of 50 gm.The budget of the machine should not exceed Rs.4000. The device should shift the cargo for a distance of 6 feet.The device should pick the cargo and shift it to respective destination.
 
 
 
