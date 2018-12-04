@@ -37,9 +37,9 @@ Uses conveyor belt,robotic arm,DC motors and hydrolic lift.
 ![](https://user-images.githubusercontent.com/42737215/48823316-60309f80-ed86-11e8-9081-26d4e97eeeaf.PNG)
 
 * Uses Four bar mechanism For locomotion
-* A Rack and Pinion Lift is connected as to shift the cargo from different floors. 
-* This system uses a stepper motor for 180 degree rotation of rack and pinion lift system.
-* Cargo is to be manually placed on the platform.
+* A Gripper is attached at the bottom to pick and release the cargo.
+* This system is controlled by Bluetooth module.
+* Cargo is to be manually placed on the platform and is picked by the bot.
 
 
 # Design Idea 3
