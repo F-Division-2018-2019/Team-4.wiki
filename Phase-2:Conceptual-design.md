@@ -65,12 +65,12 @@ Uses conveyor belt,robotic arm,DC motors and hydrolic lift.
 |OBJECTIVE|DESIGN IDEA 1|DESIGN IDEA 2|DESIGN IDEA 3|DESIGN IDEA 4|
 |---------|-------------|-------------|-------------|-------------|
 |COST|DATUM|+|--|++|
-|SAFETY|DATUM|++|-|+|
+|SAFETY|DATUM|+|-|++|
 |SPEED|DATUM|+|++|-|
 |PORTABILITY|DATUM|+|++|--|
-|+ve|0|29|20|23|
+|+ve|0|24|20|28|
 |-ve|0|0|23|13|
-|TOTAL|0|29|-3|10|
+|TOTAL|0|24|-3|15|
 
 
 # JUSTIFICATION
