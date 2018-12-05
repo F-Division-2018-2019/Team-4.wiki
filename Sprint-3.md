@@ -2,7 +2,7 @@
 
 # ELECTRONIC CIRCUIT DIAGRAM:
 
-
+![](https://user-images.githubusercontent.com/42678014/49508377-94d54880-f8a8-11e8-8899-a485d8f1f4bc.png)
 
 # Bill Of Materials(BOM):
 |S.No.|Part name|Material used|Description about part|Quantity|Fabrication|
