@@ -1,5 +1,15 @@
 # Bill Of Materials:
-![](https://user-images.githubusercontent.com/42737215/49494903-41063780-f887-11e8-9695-0fd5ee20dbfe.PNG)
+|S. No.|	Parts Name	|Material used|	Description about part	|Quantity	|Fabrication|
+|------|------------------------|-------------|-------------------------|---------------|-----------|
+|1	|Servo motorSG90	     |------|	180 degree rotation|	1|	    ------|
+|2|	Nut|	     ------	|2 mm (5),4 mm (2),3mm(1)	|8|	    ------|
+|3|	Bolt|	     ------	|2 mm (14),4 mm (2),3 mm (1)	|17|	    ------|
+|4|	Screw	 |    ------	|10mm|	4	|    ------|
+|5|	Servo base|	Acrylic sheet| 80mm*80mm|	1|Cutting|
+|6|	Gripper|	Acrylic sheet|	70mm length,60mm width|	2	|Cutting|
+|7|	Gear	|Acrylic sheet	|5mm diameter,65mm length with N9|	2|	Cutting|
+|8|	Washer|	Acrylic sheet	|6mm diameter|	3	|     ------|
+|9|	Washer|	Iron metal|	2mm diameter|	5	|     ------|
 
 
 # Flow chart:
