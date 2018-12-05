@@ -21,3 +21,11 @@
 ![](https://user-images.githubusercontent.com/42737215/49203167-44a04700-f3cd-11e8-87ad-4ba84f0fea02.PNG)
 
 
+# Building Phase
+ 
+* Using autodesk inventor we have created and cut the specific dimensions of our gripper using leaser cutting machine.
+* Next step includes joining the gripper using specific nut and bolt.
+* Last step is drilling the servo sg90 with gears and and gluing process. 
+
+# Testing Phase
+
