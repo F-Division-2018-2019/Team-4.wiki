@@ -36,6 +36,7 @@ To cut  the crops in agricultural field .
 2.In business sector 
 
 To transfer the files in M.N.C companies.
+
 3.In disaster
 
 In flood and natural disaster transfering the substance can be done by using rope robot. 
