@@ -21,7 +21,7 @@ For coming recent years there is a great demand for rope robot, which has attrac
 3.Conveyors are capable of transmitting input substance of only certain type and  certain conveying capacity. 
 # Draw back of our project Rope Robot
 
- Rope robot which we have designed cant move in all ropes and in all direction of rope.It can move in only those rope which has high friction and the robot can move only in vertical direction of rope. 
+ Rope robot which we have designed, cant move in all ropes and in all direction of rope.It can move in only those rope which has high friction and can move only in vertical direction of rope. 
 
 # How to overcome the drawbacks of Rope Robot
 By modifying the arms and creating more friction on surface of arms will make our robot more advanced then previous one.Rope robot consists of arduino , bluetooth ,2 channel relay,servo motor ,DC geared Johnson motor.
