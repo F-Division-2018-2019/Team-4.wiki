@@ -12,7 +12,9 @@
 # Flow Chart:
 ![](https://user-images.githubusercontent.com/42737215/49506081-2b9f0680-f8a3-11e8-9d39-5178e6f6faaf.PNG)
 
-![](![final robot](https://user-images.githubusercontent.com/42737215/49539979-f3281880-f8f4-11e8-8906-d464deebf6c9.PNG))
+# 3D Modeling:
+
+![final robot](https://user-images.githubusercontent.com/42737215/49539979-f3281880-f8f4-11e8-8906-d464deebf6c9.PNG)
   
 # Building phase:
 
