@@ -40,10 +40,10 @@ To transfer the files in M.N.C companies.
 
 In flood and natural disaster transfering the substance can be done by using rope robot. 
  
-# Function of our product
+# Functions of our product
 
 * It can be easily controlled in our mobile.
 
-* Rope robot can perform following function in forward , backward ,stop , hold , release.
+* Rope robot can perform following function like moving forward , backward ,stop , hold , release.
 
-* Rope 
+* Rope robot can move only in two planes.
