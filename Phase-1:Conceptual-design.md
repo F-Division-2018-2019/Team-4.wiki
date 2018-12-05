@@ -40,8 +40,7 @@
 
 # Glass Box:
 
-
-![glass box](https://user-images.githubusercontent.com/42678014/45510597-4be58a80-b7b8-11e8-8c4c-bc22723c3ea9.JPG)
+![](https://user-images.githubusercontent.com/42737215/49494663-647cb280-f886-11e8-8847-2dd69d13c043.PNG)
 
 
 
