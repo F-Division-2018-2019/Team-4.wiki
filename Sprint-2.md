@@ -7,8 +7,8 @@
 |4	|2 Channel Relay|	        ----	|10 input pins|	2|	          ----| 
 |5	|Breadboard|	        ----	|Mini board with 170 pins|	1|	          ----|
 |6	|Jumper cables|	        ----	|Two way and one way|	15|	          ----|
-|7	|Gear P32 N28	|Plastic Gear with 6mm diameter|	3|	          ----|
-|8	|Gear P32 N68	|Plastic	Gear with 6mm diameter|	2|	          ----|
+|7	|Invento Plastic Spur Gear |Plastic Gear with 6mm diameter|	3|	          ----|
+|8	|Plastic Large Spur Gear	|Plastic	Gear with 6mm diameter|	2|	          ----|
 |9	|Body|	Acrylic sheet|	200mm*70mm	|2	|Cutting|
 |10|Arm|Acrylic sheet|30mm*130mm,5mm thickness,45degree(65mm length) & 90 degree(45mm length) angles|4|Cutting,Bending|
 |11|	Crank|	Acrylic sheet|	45mm*20mm,6mm hole	|4|	Cutting|
@@ -26,3 +26,6 @@
 # Flow chart:
 
 ![](https://user-images.githubusercontent.com/42737215/49203362-fc355900-f3cd-11e8-8e36-3b20ea1c1175.PNG)
+
+# MIT APP:
+
