@@ -14,10 +14,13 @@
 
 ![](![final robot](https://user-images.githubusercontent.com/42737215/49539979-f3281880-f8f4-11e8-8906-d464deebf6c9.PNG))
   
-# Building phase
+# Building phase:
 
 * Fixing of base with gripper.
 *By using bluetooth model and M.I.T app we are able to control the bot in our phone.
 * The bot can move forward ,backward,stop,hold and release.
 
-# Testing phase  
+# Testing phase:
+
+  
+ After connecting the gripper, we check the movements of rope robot by uploading arduino program.
