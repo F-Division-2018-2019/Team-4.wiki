@@ -1,7 +1,7 @@
 # PLANNING:
 
 # Electronic circuit diagram:
-
+![](https://user-images.githubusercontent.com/42678014/49506257-a536f480-f8a3-11e8-9dc1-b33856224a49.JPG)
 
 # Bill Of Materials:
 |S. No.|	Parts Name	|Material used|	Description about part	|Quantity	|Fabrication|
