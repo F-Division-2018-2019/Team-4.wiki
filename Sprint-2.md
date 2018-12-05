@@ -1,4 +1,4 @@
-# PLANNING:
+# # PLANNING:
 
 # ELECTRONIC CIRCUIT DIAGRAM:
 
@@ -42,7 +42,7 @@
 
 ![](https://user-images.githubusercontent.com/42678014/49506937-63a74900-f8a5-11e8-99db-c5ceacdba5eb.JPG)
 
-# Building phase
+# Building phase:
 
 * Using autodesk inventor we have created the specific dimensions ,cut the base and chessy in leaser cutting machine.
 * Fixing of 60 rpm motors and shaft in their respective holes.
@@ -51,3 +51,8 @@
 * Fixing of screw and nylon rod.
 *Fixing of arduino,2 channel relay,bluetooth module and battery on rope robot.
 * Last step includes connection of relay, arduino, bluetooth. 
+
+# Testing phase:
+
+We check the movement of rope robot i.e. move forward,backward and stop by uploading arduino program.It successfully worked.
+
