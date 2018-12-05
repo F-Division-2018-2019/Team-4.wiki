@@ -26,3 +26,17 @@ For coming recent years there is a great demand for rope robot, which has attrac
 # How to overcome the drawbacks of Rope Robot
 By modifying the arms and creating more friction on surface of arms will make our robot more advanced then previous one.Rope robot consists of arduino , bluetooth ,2 channel relay,servo motor ,DC geared Johnson motor.
 We can easily control this rope walking bot in our mobile using M.I.T app.At the end , prototype has satisfied all the needs of client and person is satisfied with rope walking bot.  
+
+# Advantages
+
+1.In Agriculture Field
+
+To cut  the crops in agricultural field .
+
+2.In business sector 
+
+To transfer the files in M.N.C companies.
+3.In disaster
+
+In flood and natural disaster transfering the substance can be done by using rope robot. 
+ 
