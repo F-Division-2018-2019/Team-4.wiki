@@ -20,7 +20,9 @@
 # Flow chart:
 ![](https://user-images.githubusercontent.com/42737215/49203167-44a04700-f3cd-11e8-87ad-4ba84f0fea02.PNG)
 
-![](![gripper cad](https://user-images.githubusercontent.com/42737215/49539822-8dd42780-f8f4-11e8-8e41-812d63c50dfa.PNG))
+# 3D Modeling
+
+![gripper cad](https://user-images.githubusercontent.com/42737215/49539822-8dd42780-f8f4-11e8-8e41-812d63c50dfa.PNG)
 
 
 # Building Phase:
