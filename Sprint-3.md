@@ -23,4 +23,4 @@
 # Testing phase:
 
   
- After connecting the gripper, we check the movements of rope robot by uploading arduino program.
+ After connecting the gripper, we check the movements of rope robot by controlling with bluetooth module.
