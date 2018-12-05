@@ -18,8 +18,8 @@
 |9	|Body|	Acrylic sheet|	200mm*70mm	|2	|Cutting|
 |10|Arm|Acrylic sheet|30mm*130mm,5mm thickness,45degree(65mm length) & 90 degree(45mm length) angles|4|Cutting,Bending|
 |11|	Crank|	Acrylic sheet|	45mm*20mm,6mm hole	|4|	Cutting|
-|12|	Shaft|	        ----	|6.4mm thickness,200mm length|	2|	 Drilling|
-|13|	Gear shaft	 |       ----	|6.4mm thickness,110mm length	|2|	         ----|
+|12|	Shaft|	        ----	|6mm thickness,200mm length|	2|	 Drilling|
+|13|	Gear shaft	 |       ----	|6mm thickness,110mm length	|2|	         ----|
 |14|	Base	|Acrylic sheet	200mm length,30mm width	|1|	Cutting|
 |15|	Clamp	|Aluminium|	15mm*20mm|	2|	         ----|
 |16|	Washer	|Acrylic sheet	|6mm diameter|	12|	         ----|
