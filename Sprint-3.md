@@ -1,3 +1,9 @@
+# PLANNING:
+
+# ELECTRONIC CIRCUIT DIAGRAM:
+
+
+
 # Bill Of Materials(BOM):
 |S.No.|Part name|Material used|Description about part|Quantity|Fabrication|
 |-----|---------|-------------|----------------------|--------|-----------|
