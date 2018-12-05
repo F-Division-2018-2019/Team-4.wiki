@@ -12,7 +12,6 @@ For coming recent years there is a great demand for rope robot, which has attrac
 
 4.Helicopter
 
-
 # Drawbacks of existing solutions:
 
 1.Drones and helicopters are very expensive.
@@ -41,3 +40,10 @@ To transfer the files in M.N.C companies.
 
 In flood and natural disaster transfering the substance can be done by using rope robot. 
  
+# Function of our product
+
+* It can be easily controlled in our mobile.
+
+* Rope robot can perform following function in forward , backward ,stop , hold , release.
+
+* Rope 
