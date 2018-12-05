@@ -23,11 +23,13 @@
 ![](![gripper cad](https://user-images.githubusercontent.com/42737215/49539822-8dd42780-f8f4-11e8-8e41-812d63c50dfa.PNG))
 
 
-# Building Phase
+# Building Phase:
  
 * Using autodesk inventor we have created and cut the specific dimensions of our gripper using leaser cutting machine.
 * Next step includes joining the gripper using specific nut and bolt.
-* Last step is drilling the servo sg90 with gears and and gluing process. 
+* Last step is drilling the Servo SG90 with gears and and gluing process. 
 
-# Testing Phase
+# Testing Phase:
+
+We check the working of gripper by uploading the servo program in arduino. 
 
