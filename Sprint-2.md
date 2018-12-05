@@ -41,3 +41,13 @@
 
 
 ![](https://user-images.githubusercontent.com/42678014/49506937-63a74900-f8a5-11e8-99db-c5ceacdba5eb.JPG)
+
+# Building phase
+
+* Using autodesk inventor we have created the specific dimensions ,cut the base and chessy in leaser cutting machine.
+* Fixing of 60 rpm motors and shaft in their respective holes.
+* Fixing of gears and nylon rod for fine adjustment in the shaft.
+* Next is fixing of crank ,arms along with sleeves, washers.
+* Fixing of screw and nylon rod.
+*Fixing of arduino,2 channel relay,bluetooth module and battery on rope robot.
+* Last step includes connection of relay, arduino, bluetooth. 
