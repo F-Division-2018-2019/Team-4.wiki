@@ -11,3 +11,11 @@
 
 # Flow Chart:
 ![](https://user-images.githubusercontent.com/42737215/49506081-2b9f0680-f8a3-11e8-9d39-5178e6f6faaf.PNG)
+  
+# Building phase
+
+* Fixing of base with gripper.
+*By using bluetooth model and M.I.T app we are able to control the bot in our phone.
+* The bot can move forward ,backward,stop,hold and release.
+
+# Testing phase  
