@@ -67,7 +67,7 @@ Ranking the objectives in the order of decreasing value of importance and the li
 5. The maximum height that the device can reach is 5 feet.
 
 ## Version 1.2
- Design a device for the shifting of carton cargo from one building to other.the machine should be user friendly,safe to use,have more working efficiency with the sensibility of cargo. The overall dimension of the machine should not exceed 9 * 5 * 12 inches, dimension of the cargo is 10*10 cm and it could cost less than Rs.4000 and able to lift the minimum weight of 200 gm
+ Design a device for the shifting of carton cargo from one building to other.the machine should be user friendly,safe to use,have more working efficiency with the sensibility of cargo.The dimension of the cargo is 10*10 cm and it could cost less than Rs.4000 and able to lift the minimum weight of 200 gm
 
 ## Identify functions
 1. The device must be automatic.
@@ -76,7 +76,7 @@ Ranking the objectives in the order of decreasing value of importance and the li
 
 
 ## Revised Problem Definition:
-  Design a device for the shifting of cargo which is manually placed. Overall dimension of the device must be 9 * 6 * 17 inches.The device must be affordable, user friendly, portable. The device should be able to lift a minimum weight of 50 gm.The budget of the machine should not exceed Rs.4000. The device should shift the cargo for a distance of 6 feet.The device should pick the cargo and shift it to respective destination.
+  Design a device for the shifting of cargo which is manually placed.The device must be affordable, user friendly, portable. The device should be able to lift a minimum weight of 50 gm.The budget of the machine should not exceed Rs.4000. The device should shift the cargo for a distance of 6 feet.The device should pick the cargo and shift it to respective destination.
 
 
 
