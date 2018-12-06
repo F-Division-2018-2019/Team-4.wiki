@@ -31,6 +31,10 @@
 * Next step includes joining the gripper using specific nut and bolt.
 * Last step is drilling the Servo SG90 with gears and and gluing process. 
 
+![whatsapp image 2018-12-06 at 6 00 19 am](https://user-images.githubusercontent.com/42678014/49553141-4792be80-f91c-11e8-9ce1-a35585560ced.jpeg)
+
+Model after Sprint 1.
+
 # Testing Phase:
 
 We check the working of gripper by uploading the servo program in arduino. 
