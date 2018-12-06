@@ -54,7 +54,9 @@
 *Fixing of arduino,2 channel relay,bluetooth module and battery on rope robot.
 * Last step includes connection of relay, arduino, bluetooth. 
 
-![](https://user-images.githubusercontent.com/42678014/49552764-f7672c80-f91a-11e8-8c69-dcf67eee37eb.jpeg)
+
+![](https://user-images.githubusercontent.com/42678014/49552941-8f651600-f91b-11e8-8555-40ab517b414f.jpeg)
+
 Model After Sprint 2.
 
 # Testing phase:
